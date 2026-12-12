@@ -19,5 +19,5 @@ Notes
   - Designer, curator and maker names and prices are placeholder content
     and must be replaced with real ones before launch.
   - Product photos and garment images are AI stand-ins for the prototype.
-  - Fonts: DM Serif Display and Instrument Sans, SIL Open Font License
+  - Fonts: Libre Bodoni and Instrument Sans, SIL Open Font License
     (licence files in assets/fonts).
