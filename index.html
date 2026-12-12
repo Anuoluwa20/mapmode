@@ -60,130 +60,55 @@ img{display:block}
 @keyframes wordB{from{opacity:0;transform:translateY(.35em)}to{opacity:1;transform:none}}
 @supports (animation-timeline: view()){.reveal{animation:dealA linear both;animation-timeline:view();animation-range:entry 5% entry 45%}}
 .hd{position:sticky;top:0;z-index:30;height:0;overflow:visible}
-.hd-bar{height:82px;box-sizing:border-box;display:flex;align-items:center;gap:32px;padding:0 max(48px,calc((100% - 1312px) / 2 + 48px));color:#160A15;animation:hdIn .9s .1s cubic-bezier(.2,.7,.1,1) both}
+.hd-bar{height:96px;box-sizing:border-box;display:flex;align-items:center;gap:40px;padding:0 max(64px,calc((100% - 1312px) / 2 + 64px));color:#F6EFE3;animation:hdIn .9s .1s cubic-bezier(.2,.7,.1,1) both}
 @supports (animation-timeline: scroll()){.hd-bar{animation:hdIn .9s .1s cubic-bezier(.2,.7,.1,1) both,hdS linear both;animation-timeline:auto,scroll();animation-range:normal,0px 80px}}
-@keyframes hdIn{from{transform:translateY(-8px)}to{transform:none}}
-@keyframes hdS{from{background:rgba(245,241,233,0);height:82px;box-shadow:0 1px 0 rgba(22,10,21,0)}to{background:rgba(245,241,233,.95);height:68px;box-shadow:0 1px 0 rgba(22,10,21,.1);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}}
-.hd-logo{display:inline-flex;align-items:baseline;gap:3px;text-decoration:none;color:#160A15}
-.hd-logo span{font-size:18px;font-weight:600;letter-spacing:.14em;line-height:1}
-.hd-logo i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#E26280}
-.hd-nav{margin:0 auto;display:flex;gap:36px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-.hd-link{position:relative;padding:10px 0;color:inherit;text-decoration:none;opacity:.82;transition:opacity .2s}.hd-link:hover{opacity:1}
-.hd-link::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:1.5px;background:#E26280;transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.1,1)}.hd-link:hover::after{transform:scaleX(1)}
-.hd-cta{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#160A15;padding:8px 2px;margin-right:6px;white-space:nowrap;transition:color .2s}.hd-cta:hover{color:#5A6FB8}
-.hd-tools{display:flex;align-items:center;gap:2px}
-.hd-ic{position:relative;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer;transition:background .2s}.hd-ic:hover{background:rgba(22,10,21,.07)}
-.hd-badge{position:absolute;top:5px;right:3px;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border-radius:8px;background:#E26280;color:#fff;font-size:10px;font-weight:600;line-height:16px;text-align:center}
-@media (max-width:1000px){.hd-nav,.hd-cta{display:none}.hd-tools{margin-left:auto}.hd-bar{padding:0 20px}}
-.hero{position:relative;background:#F5F1E9;color:#160A15;overflow:hidden;padding-top:82px}
-.hero-top{position:relative;max-width:1440px;margin:0 auto;padding:18px 0 0 48px;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.18fr);align-items:end;min-height:560px}
-.hero-copy{position:relative;z-index:4;padding:16px 24px 48px 0}
-.hero-h1-wrap{position:relative;display:inline-block}
-.hero-h1{margin:0;font-family:'Instrument Sans',sans-serif;font-weight:600;font-size:clamp(58px,6.8vw,104px);line-height:.89;letter-spacing:-.045em;color:#160A15}
-.hero-stamp{position:absolute;right:-74px;top:38%;width:72px;height:72px;display:grid;place-items:center;color:#D66058;pointer-events:none}
-.hero-stamp-ring{position:absolute;inset:0;width:100%;height:100%;animation:spinSlow 26s linear infinite}
-@keyframes spinSlow{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-.hero-sub{margin:24px 0 28px;max-width:360px;font-size:15px;line-height:1.55;color:#3D2E3B}
-.hero-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-.pill-rose{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 24px;border-radius:999px;background:#E26280;color:#fff;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 10px 24px rgba(226,98,128,.28);transition:transform .2s,background .2s}.pill-rose:hover{background:#CE4D6B;transform:translateY(-1px)}
-.hero-link-alt{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#160A15;text-decoration:none;border-bottom:1.5px solid #160A15;padding-bottom:3px;transition:color .2s,border-color .2s}.hero-link-alt:hover{color:#5A6FB8;border-color:#5A6FB8}
-.hero-meta-bar{margin-top:30px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.hero-dots{display:flex;gap:4px;align-items:center}
-.dotb{width:22px;height:22px;display:grid;place-items:center;border:0;background:none;padding:0;cursor:pointer}
-.dot{display:block;width:6px;height:6px;border-radius:99px;background:rgba(22,10,21,.22);transition:width .4s cubic-bezier(.2,.7,.1,1),background .25s}.dot.on{width:22px;background:#5A6FB8}
-.h2-pause{width:28px;height:28px;border-radius:50%;border:1px solid rgba(22,10,21,.24);background:none;color:#160A15;font-size:9px;cursor:pointer;display:grid;place-items:center}
-.hero-look-label{font-size:12px;color:#4B3A49;font-weight:500}
-.hero-look-label strong{color:#160A15;font-weight:600}
-.hero-stage{position:relative;height:560px;display:flex;align-items:flex-end;justify-content:center}
-.hero-poly{position:absolute;left:4%;right:6%;top:26px;bottom:0;background:#5A6FB8;clip-path:polygon(19% 7%,97% 0%,80% 100%,0% 100%,11% 56%,2% 48%,13% 38%);z-index:1}
-.hero-garment{position:relative;z-index:2;height:535px;width:auto;max-width:74%;object-fit:contain;object-position:bottom center;filter:drop-shadow(0 24px 36px rgba(22,10,21,.28));transform-origin:bottom center;margin-right:48px}
-.hero-scroll{position:absolute;right:54px;top:46%;z-index:3;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:10px;font-weight:600;letter-spacing:.1em;line-height:1.25;text-align:center;color:#160A15}
-.hero-scroll i{display:block;width:1px;height:44px;background:rgba(22,10,21,.45)}
-.hero-mini-card{position:absolute;right:24px;bottom:0;width:118px;height:146px;z-index:4;border:0;padding:8px 6px 0;box-sizing:border-box;background:#8CA2D6;cursor:pointer;overflow:hidden;clip-path:polygon(14% 0,100% 0,100% 100%,0 100%,0 18%);box-shadow:0 16px 32px rgba(22,10,21,.16);transition:transform .3s cubic-bezier(.2,.7,.1,1)}.hero-mini-card:hover{transform:translateY(-4px)}
-.hero-mini-card img{width:100%;height:100%;object-fit:contain;object-position:bottom center}
-.hero-plus-fab{position:absolute;right:48px;bottom:-18px;z-index:8;width:36px;height:36px;border-radius:50%;border:0;background:#E26280;color:#fff;font-size:20px;line-height:1;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 20px rgba(226,98,128,.38);transition:transform .2s,background .2s}.hero-plus-fab:hover{transform:scale(1.08);background:#CE4D6B}
-.gA{animation:gIn .45s cubic-bezier(.2,.7,.1,1) both}.gB{animation:gIn2 .45s cubic-bezier(.2,.7,.1,1) both}
-@keyframes gIn{from{opacity:.88;transform:translateY(10px) scale(1.02)}to{opacity:1;transform:none}}@keyframes gIn2{from{opacity:.88;transform:translateY(10px) scale(1.02)}to{opacity:1;transform:none}}
-.hero-bento{position:relative;z-index:5;max-width:1440px;margin:0 auto;display:grid;grid-template-columns:30% 36% 34%;border-top:1px solid rgba(22,10,21,.08);min-height:360px}
-.bento-feat{position:relative;background:#5A6FB8;color:#F6EFE3;overflow:hidden;clip-path:polygon(0 0,85% 0,100% 23%,93% 28%,100% 100%,0 100%);min-height:360px}
-.bento-feat-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;opacity:.88;mix-blend-mode:luminosity;filter:contrast(1.08)}
-.bento-feat-tint{position:absolute;inset:0;background:linear-gradient(155deg,rgba(90,111,184,.58) 0%,rgba(68,85,158,.78) 100%)}
-.bento-feat-fg{position:relative;z-index:2;height:100%;box-sizing:border-box;padding:28px 36px 28px 48px;display:flex;flex-direction:column;justify-content:flex-end}
-.bento-feat-title{margin:0 0 14px;font-size:28px;font-weight:600;line-height:1.05;letter-spacing:-.025em;color:#F5F1E9}
-.bento-feat-plus{width:30px;height:30px;border-radius:50%;border:0;background:#F5F1E9;color:#160A15;font-size:17px;line-height:1;display:grid;place-items:center;cursor:pointer;text-decoration:none;transition:transform .2s}.bento-feat-plus:hover{transform:scale(1.08)}
-.bento-mid{position:relative;padding:30px 32px 26px 28px;display:flex;flex-direction:column;justify-content:space-between;background:#F5F1E9}
-.bento-eyebrow{margin:0 0 14px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#C85E53}
-.bento-crafts{display:flex;flex-direction:column;align-items:flex-start;gap:0}
-.bento-craft{border:0;background:none;padding:0;margin:0;font-family:'Instrument Sans',sans-serif;font-size:clamp(30px,2.9vw,42px);font-weight:600;line-height:1.02;letter-spacing:-.035em;color:#160A15;cursor:pointer;text-align:left;transition:color .2s,transform .2s}.bento-craft:hover,.bento-craft.on{color:#5A6FB8;transform:translateX(4px)}
-.bento-mid-foot{margin-top:22px;display:flex;align-items:flex-end;justify-content:space-between;gap:18px}
-.bento-mid-copy{max-width:210px}
-.bento-mid-copy p{margin:0 0 12px;font-size:11.5px;line-height:1.45;color:#4B3A49}
-.bento-mid-link{font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#160A15;text-decoration:none;display:inline-flex;align-items:center;gap:6px}.bento-mid-link:hover{color:#5A6FB8}
-.bento-tilt{width:112px;height:126px;flex:0 0 auto;background:#5A6FB8;padding:10px;box-sizing:border-box;transform:rotate(-6deg);clip-path:polygon(0 0,44% 0,50% 10%,58% 0,100% 0,100% 100%,0 100%);box-shadow:0 14px 28px rgba(22,10,21,.14);transition:transform .3s cubic-bezier(.2,.7,.1,1)}.bento-tilt:hover{transform:rotate(-2deg) translateY(-4px)}
-.bento-tilt img{width:100%;height:100%;object-fit:cover}
-.bento-right{position:relative;padding:30px 48px 26px 32px;border-left:1px solid rgba(22,10,21,.07);display:flex;flex-direction:column;justify-content:space-between;background:#F5F1E9}
-.bento-right-title{margin:0 0 18px;font-size:clamp(26px,2.4vw,34px);font-weight:600;line-height:1.05;letter-spacing:-.03em;color:#160A15;max-width:290px}
-.bento-oval{width:100%;max-width:300px;height:195px;align-self:center;overflow:hidden;border-radius:56% 44% 52% 48% / 44% 52% 48% 56%;box-shadow:0 16px 34px rgba(22,10,21,.12)}
-.bento-oval img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:transform .7s cubic-bezier(.2,.7,.1,1)}.bento-oval:hover img{transform:scale(1.05)}
-.hero-bar{background:#EDC95E;color:#160A15;border-top:1px solid rgba(22,10,21,.08)}
-.hero-bar-in{max-width:1440px;margin:0 auto;padding:18px 48px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
-.hero-bar-label{font-size:10px;font-weight:600;letter-spacing:.1em;line-height:1.3;text-transform:uppercase;max-width:165px}
-.hero-bar-marks{flex:1;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.hero-bar-mark{font-size:20px;font-weight:600;letter-spacing:-.02em;color:#160A15;display:inline-flex;align-items:baseline;gap:6px}
-.hero-bar-mark small{font-size:10px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
-@media (max-width:980px){
-  .wrap{padding:0 24px}
-  .hero{padding-top:76px}
-  .hero-top{grid-template-columns:1fr;padding:12px 24px 0;min-height:auto}
-  .hero-copy{padding:8px 0 28px}
-  .hero-stamp{right:-44px;width:58px;height:58px}
-  .hero-stage{height:410px}
-  .hero-garment{height:385px;margin-right:0}
-  .hero-scroll{right:8px}
-  .hero-mini-card{right:12px;width:90px;height:112px}
-  .hero-plus-fab{right:20px}
-  .hero-bento{grid-template-columns:1fr 1fr;min-height:auto}
-  .bento-feat{clip-path:polygon(0 0,88% 0,100% 18%,94% 23%,100% 100%,0 100%);min-height:280px}
-  .bento-feat-fg{padding:24px 24px}
-  .bento-mid{padding:28px 24px}
-  .bento-right{grid-column:1/-1;padding:28px 24px;border-left:0;border-top:1px solid rgba(22,10,21,.08);flex-direction:row;align-items:center;gap:24px}
-  .bento-right-title{margin:0}
-  .bento-oval{max-width:260px;height:180px;flex:0 0 auto}
-  .hero-bar-in{padding:18px 24px}
-  .hero-bar-marks{gap:14px 22px}
-}
-@media (max-width:640px){
-  .wrap{padding:0 20px}
-  .hero-top{padding:8px 20px 0}
-  .hero-h1{font-size:clamp(48px,14.5vw,66px)}
-  .hero-stamp{right:-22px;top:36%;width:48px;height:48px}
-  .hero-sub{margin:18px 0 22px;font-size:14px}
-  .hero-actions{gap:16px}
-  .hero-meta-bar{margin-top:22px;gap:10px}
-  .hero-stage{height:350px}
-  .hero-poly{left:0;right:0;top:14px}
-  .hero-garment{height:330px;max-width:80%}
-  .hero-scroll{display:none}
-  .hero-mini-card{right:8px;bottom:8px;width:78px;height:96px}
-  .hero-plus-fab{right:14px;bottom:-18px}
-  .hero-bento{grid-template-columns:1fr}
-  .bento-feat{clip-path:none;min-height:260px}
-  .bento-feat-fg{padding:22px 20px}
-  .bento-mid{padding:26px 20px}
-  .bento-mid-foot{gap:12px}
-  .bento-tilt{width:92px;height:106px}
-  .bento-right{grid-column:auto;padding:26px 20px;flex-direction:column;align-items:flex-start}
-  .bento-right-title{margin-bottom:16px;max-width:none}
-  .bento-oval{max-width:100%;height:190px;align-self:stretch}
-  .hero-bar-in{padding:18px 20px;gap:14px}
-  .hero-bar-label{max-width:none}
-  .hero-bar-marks{display:flex;flex-wrap:wrap;gap:12px 22px;width:100%}
-  .hero-bar-mark{font-size:16px}
-  #stylist h2{font-size:clamp(34px,9.5vw,52px)!important}
-  .deck-info .serif{font-size:78px!important}
-}
+@keyframes hdIn{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+@keyframes hdS{from{background:rgba(23,5,21,0);height:96px;box-shadow:0 1px 0 rgba(246,239,227,0)}to{background:rgba(23,5,21,.94);height:72px;box-shadow:0 1px 0 rgba(246,239,227,.12)}}
+.hd-logo{display:inline-flex;flex-direction:column;gap:5px;text-decoration:none;color:inherit}
+.hd-logo span{font-size:19px;font-weight:500;letter-spacing:.32em;line-height:1}.hd-logo i{display:block;height:3px;width:calc(100% - .32em);background:currentColor}
+.hd-nav{margin-left:auto;display:flex;gap:44px;font-size:14px;font-weight:500;letter-spacing:.02em}
+.hd-link{position:relative;padding:10px 0;color:inherit;text-decoration:none;opacity:.88;transition:opacity .2s}.hd-link:hover{opacity:1}
+.hd-link::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:1px;background:#E3C98A;transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.1,1)}.hd-link:hover::after{transform:scaleX(1)}
+.hd-tools{display:flex;align-items:center;gap:4px}
+.hd-ic{position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer;transition:background .2s}.hd-ic:hover{background:rgba(246,239,227,.1)}
+.hd-badge{position:absolute;top:6px;right:4px;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border-radius:8px;background:#E3C98A;color:#260B24;font-size:10px;font-weight:600;line-height:16px;text-align:center}
+@media (max-width:1000px){.hd-nav{display:none}.hd-tools{margin-left:auto}}
+.hero{position:relative;height:940px;background:#170515;color:#F6EFE3;overflow:hidden}
+.hero-spot{position:absolute;left:50%;top:-220px;width:1200px;height:1200px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(120,44,104,.55),rgba(68,22,64,.28) 45%,rgba(23,5,21,0) 78%);pointer-events:none}
 .deck-light{position:absolute;left:50%;top:-112px;height:640px;width:auto;max-width:none;transform:translateX(-50%);pointer-events:none;z-index:0}
 @media (max-width:980px){.deck{margin-top:40px}.deck-light{top:-68px;height:484px}}
+.hero-light{position:absolute;left:50%;top:-26px;height:940px;width:auto;max-width:none;transform:translateX(-50%);mix-blend-mode:screen;pointer-events:none;z-index:0;animation:fadein 1.4s both}
+.hero-stage{position:relative;height:100%}
+.hero-word{position:absolute;left:50%;top:100px;transform:translateX(-50%);z-index:1;white-space:nowrap;line-height:.86;color:#F6EFE3;letter-spacing:-.02em;pointer-events:none}
+.hero-floor{position:absolute;left:50%;bottom:62px;width:380px;height:50px;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(0,0,0,.75),rgba(0,0,0,0) 66%);z-index:1}
+.hero-garment{position:absolute;left:50%;bottom:76px;transform:translateX(-50%);z-index:2;width:auto;max-width:46%;object-fit:contain;filter:drop-shadow(0 34px 38px rgba(0,0,0,.5))}
+.hero-vig{position:absolute;inset:0;z-index:3;background:radial-gradient(ellipse 70% 62% at 50% 46%,rgba(23,5,21,0) 55%,rgba(10,2,9,.7) 100%);pointer-events:none}
+.hero-grain{position:absolute;inset:0;z-index:4;background:url(assets/grain.png) repeat;background-size:256px;opacity:.07;mix-blend-mode:overlay;pointer-events:none}
+.hero-left{position:absolute;left:0;top:452px;width:300px;z-index:6}
+.hero-right{position:absolute;right:0;top:460px;width:270px;text-align:right;z-index:6}
+.pill-o{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 24px;border:1px solid rgba(246,239,227,.7);border-radius:999px;color:#F6EFE3;text-decoration:none;font-size:14px;font-weight:500;transition:background .25s,color .25s,border-color .25s}.pill-o:hover{background:#F6EFE3;color:#260B24;border-color:#F6EFE3}
+.hero-card{position:absolute;left:50%;bottom:112px;width:380px;margin-left:-190px;z-index:6;box-sizing:border-box;padding:20px 20px 18px;border-radius:20px;background:rgba(46,14,42,.38);-webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%);border:1px solid rgba(246,239,227,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 30px 60px rgba(0,0,0,.35)}
+.bag-btn{display:flex;align-items:center;justify-content:center;gap:10px;height:48px;border-radius:999px;background:#F6EFE3;color:#260B24;text-decoration:none;font-weight:600;font-size:15px;transition:background .25s}.bag-btn:hover{background:#E3C98A}
+.hero-count{position:absolute;left:0;bottom:56px;z-index:6;display:flex;flex-direction:column;gap:12px}
+.h2-track{display:block;width:140px;height:2px;border-radius:2px;background:rgba(246,239,227,.2);overflow:hidden}
+.h2-fill{display:block;height:100%;width:100%;background:#E3C98A;transform-origin:0 50%}
+.hero-paused .h2-fill{animation-play-state:paused}
+.h2-pause{align-self:flex-start;width:36px;height:36px;border-radius:50%;border:1px solid rgba(246,239,227,.35);background:none;color:#F6EFE3;font-size:11px;cursor:pointer}
+.hero-dots{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:2px;z-index:6}
+.dotb{width:28px;height:28px;display:grid;place-items:center;border:0;background:none;padding:0;cursor:pointer}
+.dot{display:block;width:7px;height:7px;border-radius:99px;background:rgba(246,239,227,.38);transition:width .45s cubic-bezier(.2,.7,.1,1),background .3s}.dot.on{width:24px;background:#E3C98A}
+.h2-prev{position:absolute;right:0;bottom:56px;z-index:6;display:flex}
+.h2-mini{width:92px;height:116px;margin-left:-18px;padding:6px;border:1px solid rgba(246,239,227,.25);border-radius:10px;background:#441640;cursor:pointer;box-shadow:0 14px 28px rgba(0,0,0,.4);transition:transform .4s cubic-bezier(.2,.7,.1,1)}
+.h2-mini:hover{transform:translateY(-6px) rotate(0deg)!important}.h2-mini img{width:100%;height:100%;object-fit:contain}
+.pA{animation:prog 6s linear both}.pB{animation:prog2 6s linear both}
+@keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes prog2{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.wA{animation:wordIn .9s cubic-bezier(.2,.7,.1,1) both}.wB{animation:wordIn2 .9s cubic-bezier(.2,.7,.1,1) both}
+@keyframes wordIn{from{opacity:0;transform:translate(-50%,40px)}to{opacity:1;transform:translate(-50%,0)}}@keyframes wordIn2{from{opacity:0;transform:translate(-50%,40px)}to{opacity:1;transform:translate(-50%,0)}}
+.hero-count .wA,.hero-count .wB{animation-name:dealA}
+.gA{animation:gIn 1s cubic-bezier(.2,.7,.1,1) both}.gB{animation:gIn2 1s cubic-bezier(.2,.7,.1,1) both}
+@keyframes gIn{from{opacity:0;transform:translateX(-50%) scale(1.04)}to{opacity:1;transform:translateX(-50%) scale(1)}}@keyframes gIn2{from{opacity:0;transform:translateX(-50%) scale(1.04)}to{opacity:1;transform:translateX(-50%) scale(1)}}
+.cA{animation:fadein .6s .15s both}.cB{animation:fadeB2 .6s .15s both}@keyframes fadeB2{from{opacity:0}to{opacity:1}}
+@media (max-width:980px){.hero{height:820px}.hero-left,.hero-right,.h2-prev,.hero-count{display:none}.hero-word{top:130px}.hero-card{width:auto;left:0;right:0;margin-left:0;bottom:64px}.hero-garment{max-width:86%}}
 .st-a{animation:stA .55s cubic-bezier(.22,1,.36,1) both}.st-b{animation:stB .55s cubic-bezier(.22,1,.36,1) both}
 @keyframes stA{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}@keyframes stB{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
 @keyframes ghostA{from{opacity:0;transform:translate(-46%,0)}to{opacity:1;transform:translate(-50%,0)}}@keyframes ghostB{from{opacity:0;transform:translate(-46%,0)}to{opacity:1;transform:translate(-50%,0)}}
@@ -233,99 +158,58 @@ img{display:block}
 
 <header class="hd">
 <div class="hd-bar">
-<a href="#" aria-label="Mapmode home" class="hd-logo"><span>MAPMODE</span><i aria-hidden="true"></i></a>
-<nav aria-label="Main" class="hd-nav"><a href="#edits" class="hd-link">Edits</a><a href="#stylist" class="hd-link">Stylist</a><a href="#edits" class="hd-link">Designers</a><a href="#stylist" class="hd-link">New in</a></nav>
-<a href="#edits" class="hd-cta">Shop edits <span aria-hidden="true">↗</span></a>
+<a href="#" aria-label="Mapmode home" class="hd-logo"><span>MAPMODE</span><i></i></a>
+<nav aria-label="Main" class="hd-nav"><a href="#edits" class="hd-link">Edits</a><a href="#" class="hd-link">Designers</a><a href="#" class="hd-link">New in</a><a href="#" class="hd-link">For designers</a></nav>
 <div class="hd-tools">
-<button class="hd-ic" aria-label="Search"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></button>
-<button class="hd-ic" aria-label="Bag, 2 items"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8h14l-1 13H6z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg><span class="hd-badge">2</span></button>
-<button class="hd-ic" aria-label="Menu: all categories, language and currency"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M9 12h11M14 17h6"></path></svg></button>
+<button class="hd-ic" aria-label="Search"><svg width="19" height="19" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></button>
+<button class="hd-ic" aria-label="Bag, 2 items"><svg width="19" height="19" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 13H6z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg><span class="hd-badge">2</span></button>
+<button class="hd-ic" aria-label="Menu: all categories, language and currency"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M9 12h11M14 17h6"></path></svg></button>
 </div>
 </div>
 </header>
 
 <section class="hero {{hpClass}}" sc-camel-on-mouse-enter="{{heroPause}}" sc-camel-on-mouse-leave="{{heroPlay}}">
-<div class="hero-top">
-<div class="hero-copy">
-<div class="hero-h1-wrap">
-<h1 class="hero-h1">African<br>fashion’s<br>new guard.</h1>
-<span class="hero-stamp" aria-hidden="true">
-<svg class="hero-stamp-ring" sc-camel-view-box="0 0 84 84" fill="none">
-<circle cx="42" cy="42" r="34" stroke="currentColor" stroke-width="1.5" sc-camel-stroke-dasharray="2 4.5" sc-camel-stroke-linecap="round"></circle>
-<circle cx="42" cy="42" r="24" stroke="currentColor" stroke-width="1.1" sc-camel-stroke-dasharray="1.5 5" sc-camel-stroke-linecap="round" opacity=".7"></circle>
-</svg>
-<span style="font-size: 18px; line-height: 1; font-weight: 600">↗</span>
-</span>
+<span class="hero-spot" aria-hidden="true"></span><img class="hero-light" src="assets/spotlight.jpg" alt="" aria-hidden="true"><span class="hero-vig" aria-hidden="true"></span><span class="hero-grain" aria-hidden="true"></span>
+<div class="wrap" style="height: 100%">
+<div class="hero-stage">
+<span class="serif hero-word {{wordClass}}" aria-hidden="true" style="font-size: {{look.fs}}">{{look.word}}</span>
+<span class="hero-floor" aria-hidden="true"></span>
+<img class="hero-garment {{garmentClass}}" src="{{look.img}}" alt="{{look.alt}}" style="height: {{look.h}}">
+<div class="hero-left">
+<p class="lab" style="margin: 0 0 18px; color: #E3C98A">Issue one · Winter 2026</p>
+<h1 class="serif" style="margin: 0 0 28px; font-size: 44px; line-height: 1.06; font-weight: 400">Discover African fashion’s <em style="color: #E3C98A">new guard.</em></h1>
+<a href="#edits" class="pill-o">Explore the edits <span aria-hidden="true">↗</span></a>
 </div>
-<p class="hero-sub">The first curated marketplace dedicated to African fashion, edited by people whose taste you trust.</p>
-<div class="hero-actions">
-<a href="#edits" class="pill-rose">Explore the edits <span aria-hidden="true">→</span></a>
-<a href="#stylist" class="hero-link-alt">Find my style</a>
+<div class="hero-right">
+<p style="margin: 0 0 18px; font-size: 15px; line-height: 1.65; color: #EADFD3">The first curated marketplace dedicated to African fashion, edited by people whose taste you trust.</p>
+<a href="#stylist" style="font-size: 15px; color: #F6EFE3; text-underline-offset: 6px">Find my style</a>
 </div>
-<div class="hero-meta-bar">
+<div class="hero-card {{cardClass}}">
+<p class="lab" style="margin: 0 0 10px; font-size: 11px; color: #E3C98A">{{look.tag}}</p>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><p class="serif" style="margin: 0; font-size: 26px; line-height: 1.1">{{look.name}}</p><p style="margin: 0; font-size: 20px; font-weight: 600; white-space: nowrap">{{look.price}}</p></div>
+<p style="margin: 6px 0 16px; font-size: 13px; color: #D9C9D3">{{look.maker}}</p>
+<a href="#" class="bag-btn"><svg width="17" height="17" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 13H6z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg> Add to bag</a>
+</div>
+<div class="hero-count">
+<span class="h2-track"><span class="h2-fill {{progClass}}"></span></span>
+<button sc-camel-on-click="{{heroToggle}}" aria-label="{{heroLabel}}" class="h2-pause">{{heroIcon}}</button>
+</div>
 <div class="hero-dots" role="group" aria-label="Looks">
 <sc-for list="{{dots}}" as="d" hint-placeholder-count="5"><button class="dotb" sc-camel-on-click="{{d.go}}" aria-label="{{d.label}}" aria-current="{{d.cur}}"><span class="{{d.cls}}"></span></button></sc-for>
 </div>
-<button sc-camel-on-click="{{heroToggle}}" aria-label="{{heroLabel}}" class="h2-pause">{{heroIcon}}</button>
-<span class="hero-look-label"><strong>{{look.num}}</strong> · {{look.name}} · {{look.price}}</span>
-</div>
-</div>
-
-<div class="hero-stage">
-<span class="hero-poly" aria-hidden="true"></span>
-<img class="hero-garment {{garmentClass}}" src="{{look.img}}" alt="{{look.alt}}">
-<span class="hero-scroll" aria-hidden="true">SCROLL<br>DOWN<i></i></span>
-<button class="hero-mini-card" sc-camel-on-click="{{nextLook.go}}" aria-label="Preview next look: {{nextLook.name}}"><img src="{{nextLook.img}}" alt=""></button>
-<button class="hero-plus-fab" sc-camel-on-click="{{nextSlide}}" aria-label="Next look">+</button>
-</div>
-</div>
-
-<div class="hero-bento">
-<div class="bento-feat">
-<img class="bento-feat-img" src="assets/look-gold-silk.webp" alt="" aria-hidden="true" style="object-fit: contain; object-position: 62% 20%; mix-blend-mode: normal; opacity: 1; transform: scale(1.22); filter: drop-shadow(0 18px 28px rgba(22,10,21,.28))">
-<div class="bento-feat-fg">
-<p class="bento-feat-title">On the<br>Cover</p>
-<a href="#edits" class="bento-feat-plus" aria-label="View The Evening Edit">+</a>
-</div>
-</div>
-
-<div class="bento-mid">
-<div>
-<p class="bento-eyebrow">/ Issue one · Winter 2026</p>
-<div class="bento-crafts" role="group" aria-label="Featured crafts">
-<sc-for list="{{craftLinks}}" as="cl" hint-placeholder-count="4"><button class="{{cl.cls}}" sc-camel-on-click="{{cl.go}}">{{cl.label}}</button></sc-for>
-</div>
-</div>
-<div class="bento-mid-foot">
-<div class="bento-mid-copy">
-<p>{{look.name}} by {{look.maker}} — {{look.note}}</p>
-<a href="#edits" class="bento-mid-link">Explore pieces <span aria-hidden="true">↗</span></a>
-</div>
-<a href="#edits" class="bento-tilt" aria-label="Glass-bead evening clutch"><img src="assets/beaded-clutch.jpg" alt="Glass-bead evening clutch on a stone plinth"></a>
-</div>
-</div>
-
-<div class="bento-right">
-<p class="bento-right-title">A marketplace for the bold and the handcrafted.</p>
-<div class="bento-oval">
-<img src="assets/designer-at-work.jpg" alt="A designer standing at her cutting table in a sunlit Lagos atelier">
-</div>
-</div>
-</div>
-
-<div class="hero-bar" aria-label="Featured ateliers across Lagos, Accra, Dakar, Nairobi and Ibadan">
-<div class="hero-bar-in">
-<span class="hero-bar-label">/ Ateliers across the continent</span>
-<div class="hero-bar-marks">
-<span class="hero-bar-mark">Ìrìn Studio <small>Lagos</small></span>
-<span class="hero-bar-mark">Nana Ama <small>Accra</small></span>
-<span class="hero-bar-mark">Selo <small>Dakar</small></span>
-<span class="hero-bar-mark">Wanjiru <small>Nairobi</small></span>
-<span class="hero-bar-mark">Àdùnní <small>Ibadan</small></span>
+<div class="h2-prev">
+<sc-for list="{{nextLooks}}" as="n" hint-placeholder-count="2">
+<button class="h2-mini" sc-camel-on-click="{{n.go}}" aria-label="Show {{n.name}}" style="transform: {{n.rot}}"><img src="{{n.img}}" alt=""></button>
+</sc-for>
 </div>
 </div>
 </div>
 </section>
+<div class="ticker {{tickerClass}}" aria-label="From ateliers in Lagos, Accra, Dakar, Nairobi, Johannesburg, Abidjan and Kigali to wardrobes in London, Paris and New York" style="position: relative; border-bottom: 1px solid #DDD0C0; overflow: hidden; white-space: nowrap">
+<button sc-camel-on-click="{{toggleTicker}}" aria-label="{{tickerLabel}}" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); z-index: 2; width: 36px; height: 36px; border-radius: 50%; border: 1px solid #CDBFAF; background: #F6EFE3; color: #441640; font-size: 11px; cursor: pointer">{{tickerIcon}}</button>
+<div class="ticker-run serif" aria-hidden="true" style="display: inline-block; padding: 34px 0; font-size: 116px; line-height: 1; color: #E0D4C6">Lagos · Accra · Dakar · Nairobi · Johannesburg · Abidjan · Kigali · London · Paris · New York · Lagos · Accra · Dakar · Nairobi · Johannesburg · Abidjan · Kigali · London · Paris · New York · </div>
+<img class="tilt" src="assets/draped-hand-woven-gown.jpg" alt="" aria-hidden="true">
+</div>
 
 <section id="edits" class="eds">
 <div class="wrap" style="padding-top: 112px">
@@ -492,18 +376,10 @@ class Component extends DCLogic {
     const {slide, hflip, hp} = this.state;
     const look = {...LOOKS[slide], num: String(slide + 1).padStart(2, '0')};
     const nextLooks = [1, 2].map((d, j) => { const k = (slide + d) % LOOKS.length; return {name: LOOKS[k].name, img: LOOKS[k].img, rot: j === 0 ? 'rotate(-6deg)' : 'rotate(5deg)', go: () => this.goSlide(k)}; });
-    const nextLook = nextLooks[0];
-    const nextSlide = () => this.goSlide((slide + 1) % LOOKS.length);
-    const craftLinks = [
-      {label: 'Adire', idx: 0},
-      {label: 'Aso-oke', idx: 1},
-      {label: 'Kaftans', idx: 2},
-      {label: 'Couture', idx: 4}
-    ].map(c => ({label: c.label, cls: slide === c.idx ? 'bento-craft on' : 'bento-craft', go: () => this.goSlide(c.idx)}));
     const dots = LOOKS.map((l, k) => ({cls: k === slide ? 'dot on' : 'dot', cur: k === slide ? 'true' : 'false', label: 'Show look ' + (k + 1) + ': ' + l.name, go: () => this.goSlide(k)}));
     return {
       edDots, nextTitle, prevEdit, nextEdit,
-      look, nextLooks, nextLook, nextSlide, craftLinks, dots, wordClass: hflip ? 'wA' : 'wB', garmentClass: hflip ? 'gA' : 'gB', cardClass: hflip ? 'cA' : 'cB', progClass: (hflip ? 'pA' : 'pB'),
+      look, nextLooks, dots, wordClass: hflip ? 'wA' : 'wB', garmentClass: hflip ? 'gA' : 'gB', cardClass: hflip ? 'cA' : 'cB', progClass: (hflip ? 'pA' : 'pB'),
       hpClass: hp ? 'hero-paused' : '', heroPause: () => this.setState({hp: true}), heroPlay: () => this.setState({hp: false}),
       heroToggle: () => this.setState({hp: !hp}), heroLabel: hp ? 'Play the looks' : 'Pause the looks', heroIcon: hp ? '▶' : '❚❚',
       ed, stageClass: sflip ? 'st-a' : 'st-b',
