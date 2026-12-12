@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mapmode home, Version B, mobile</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@700;800&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6EFE3}
+a{color:#441640}a:hover{color:#260B24}
+.dk a{color:#E3C98A}.dk a:hover{color:#F6EFE3}
+.mono{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;line-height:1.45}
+.disp{font-family:'Big Shoulders',sans-serif;font-weight:700;text-transform:uppercase;line-height:.92;margin:0}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;background:#260B24;color:#F6EFE3;font:600 13px/1 'Instrument Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border:0;border-radius:0;cursor:pointer;box-sizing:border-box}
+a.btn{color:#F6EFE3}a.btn:hover,.btn:hover{background:#441640;color:#F6EFE3}
+.btn-gd,.dk a.btn-gd{background:#E3C98A;color:#260B24}.btn-gd:hover,.dk a.btn-gd:hover{background:#F6EFE3;color:#260B24}
+.ib{width:44px;height:44px;display:grid;place-items:center;background:none;border:0;color:inherit;cursor:pointer;padding:0}
+.rail{scrollbar-width:none;scroll-snap-type:x mandatory}.rail::-webkit-scrollbar{display:none}
+:focus-visible{outline:2px solid #260B24;outline-offset:3px}.dk :focus-visible{outline-color:#E3C98A}
+</style>
+</helmet>
+<div style="width: 390px; background: #F6EFE3; color: #260B24; font-family: 'Instrument Sans', sans-serif; font-size: 16px; line-height: 1.5; overflow: hidden">
+
+<sc-if value="{{showLocale}}" hint-placeholder-val="{{true}}">
+<div class="dk" style="display: flex; align-items: center; min-height: 44px; padding: 0 0 0 16px; background: #260B24; color: #F6EFE3; font-size: 13px">
+<span style="flex: 1">Shopping from France? <a href="#">View in Français · EUR</a></span>
+<button class="ib" aria-label="Dismiss language suggestion" onClick="{{dismissLocale}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+</sc-if>
+
+<header style="display: flex; align-items: center; justify-content: space-between; height: 56px; padding: 0 4px; border-bottom: 1px solid #260B24">
+<button class="ib" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+<a href="#" aria-label="Mapmode home" style="display: flex; flex-direction: column; align-items: center; gap: 3px; color: #260B24; text-decoration: none"><span style="font: 700 21px/1 'Big Shoulders', sans-serif; letter-spacing: .22em; padding-left: .22em">MAPMODE</span><span style="width: 100%; height: 2px; background: #260B24"></span></a>
+<div style="display: flex">
+<button class="ib" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15zM16 16l5 5"/></svg></button>
+<button class="ib" aria-label="Bag, 0 items" style="position: relative"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8zM9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="mono" style="position: absolute; top: 9px; right: 5px; font-size: 9px; letter-spacing: 0">0</span></button>
+</div>
+</header>
+
+<section style="padding: 16px 20px 32px">
+<div class="mono" style="display: flex; justify-content: space-between; padding-bottom: 10px; border-bottom: 1px solid rgba(38,11,36,.3)"><span>Issue 01</span><span>The wedding guest edit</span></div>
+<h1 class="disp" style="font-size: 52px; font-weight: 800; margin-top: 14px">Discover African fashion's new guard</h1>
+<p style="font-size: 17px; line-height: 1.4; margin: 12px 0 0">The first curated marketplace dedicated to African fashion.</p>
+<figure style="margin: 18px 0 0; position: relative">
+<img src="/_blob/2fe2ded1fd9a70beb08aca3c6b7e7694" alt="A woman in a floor-length indigo adire silk gown with a draped single shoulder" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 66% 18%; display: block">
+<span class="mono" style="position: absolute; right: 10px; top: 10px; padding: 4px 8px; background: rgba(38,11,36,.85); color: #F6EFE3; font-size: 10px">AI stand-in</span>
+<figcaption style="display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; font-size: 13px; line-height: 1.4"><span><span class="mono" style="font-size: 10px">On the cover · </span>Adire silk one-shoulder gown, [Designer], [City]</span><a href="ProductMobile.dc.html" style="flex: none; text-underline-offset: 3px">Shop ↗</a></figcaption>
+</figure>
+<a class="btn" href="#contents" style="margin-top: 18px">Explore the edits ↗</a>
+<div style="text-align: center; margin-top: 6px"><a href="#stylist" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; text-underline-offset: 4px">Find my style</a></div>
+</section>
+
+<section id="contents" style="padding: 8px 20px 44px">
+<div class="mono" style="display: flex; justify-content: space-between; padding: 10px 0; border-top: 3px solid #260B24"><span>02 · In this issue</span><span>{{editCount}} edits</span></div>
+<h2 class="disp" style="font-size: 40px; margin-top: 10px">Curated by people, not algorithms</h2>
+<p style="font-size: 17px; line-height: 1.45; margin: 12px 0 0">Every edit is a real tastemaker's pick. They earn a commission set by the designer, so designers and curators both get paid.</p>
+<div style="margin-top: 22px; border-top: 1px solid #260B24">
+<sc-for list="{{edits}}" as="e" hint-placeholder-count="4">
+<div style="border-bottom: 1px solid #260B24">
+<button onClick="{{e.toggle}}" aria-expanded="{{e.expanded}}" style="display: flex; gap: 14px; align-items: center; width: 100%; padding: 14px 0; background: none; border: 0; color: #260B24; text-align: left; cursor: pointer">
+<span class="disp" style="font-size: 44px; width: 52px; flex: none; color: #441640">{{e.n}}</span>
+<span style="flex: 1; min-width: 0"><span class="disp" style="display: block; font-size: 24px">{{e.title}}</span><span class="mono" style="display: block; margin-top: 6px; letter-spacing: .1em">By [Tastemaker] · Affiliate edit</span></span>
+<img src="{{e.img}}" alt="" style="width: 56px; height: 70px; object-fit: cover; object-position: {{e.pos}}; flex: none; display: block">
+</button>
+<sc-if value="{{e.open}}" hint-placeholder-val="{{false}}">
+<div style="padding: 0 0 20px">
+<a href="DayEditMobile.dc.html" style="display: block"><img src="{{e.img}}" alt="{{e.alt}}" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: {{e.pos}}; display: block"></a>
+<div style="display: flex; align-items: center; gap: 10px; margin-top: 14px"><span aria-hidden="true" style="width: 32px; height: 32px; flex: none; border-radius: 50%; background: #441640; color: #F6EFE3; display: grid; place-items: center; font: 600 12px 'Instrument Sans', sans-serif">TN</span><span class="mono" style="letter-spacing: .1em">Edited by [Tastemaker name], [City]</span></div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 14px">
+<sc-for list="{{thumbs}}" as="t" hint-placeholder-count="4">
+<a href="ProductMobile.dc.html" style="display: block; color: #260B24; text-decoration: none"><img src="{{t.img}}" alt="{{t.name}}" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: {{t.pos}}; display: block"><span class="mono" style="display: block; margin-top: 6px; font-size: 10px; letter-spacing: .06em">[£ Price]</span></a>
+</sc-for>
+</div>
+<p class="mono" style="margin: 14px 0 0; padding: 10px 12px; background: #260B24; color: #E3C98A; letter-spacing: .1em">Affiliate edit · [Name] earns a commission set by each designer</p>
+<a class="btn" href="DayEditMobile.dc.html" style="margin-top: 12px">Shop the edit ↗</a>
+</div>
+</sc-if>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section id="stylist" class="dk" style="background: #260B24; color: #F6EFE3; padding: 44px 0 44px">
+<div style="padding: 0 20px">
+<div class="mono" style="color: #C9A24A">03 · {{stylistEyebrow}}</div>
+<p class="disp" style="font-size: 40px; margin-top: 14px">I'm dressing for<br><span style="color: #E3C98A; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px">{{sentence}}</span></p>
+<div role="group" aria-label="What are you dressing for?" style="display: flex; flex-direction: column; margin-top: 20px; border-top: 1px solid rgba(246,239,227,.3)">
+<sc-for list="{{chips}}" as="c" hint-placeholder-count="5">
+<button aria-pressed="{{c.pressed}}" onClick="{{c.pick}}" style="display: flex; justify-content: space-between; align-items: center; min-height: 48px; padding: 0; background: none; border: 0; border-bottom: 1px solid rgba(246,239,227,.3); color: #F6EFE3; font: 500 16px 'Instrument Sans', sans-serif; text-align: left; cursor: pointer"><span><span class="mono" style="color: #C9A24A; margin-right: 14px">{{c.n}}</span>{{c.label}}</span><sc-if value="{{c.on}}" hint-placeholder-val="{{false}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E3C98A" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></sc-if></button>
+</sc-for>
+</div>
+<div role="group" aria-label="Show pieces for" style="display: flex; gap: 8px; margin-top: 16px">
+<sc-for list="{{who}}" as="w" hint-placeholder-count="3">
+<sc-if value="{{w.on}}" hint-placeholder-val="{{false}}"><button aria-pressed="true" onClick="{{w.pick}}" style="min-height: 44px; padding: 0 14px; background: #E3C98A; color: #260B24; border: 1px solid #E3C98A; font: 500 14px 'Instrument Sans', sans-serif; cursor: pointer">{{w.label}}</button></sc-if>
+<sc-if value="{{w.off}}" hint-placeholder-val="{{true}}"><button aria-pressed="false" onClick="{{w.pick}}" style="min-height: 44px; padding: 0 14px; background: transparent; color: #F6EFE3; border: 1px solid rgba(246,239,227,.5); font: 500 14px 'Instrument Sans', sans-serif; cursor: pointer">{{w.label}}</button></sc-if>
+</sc-for>
+</div>
+<p class="mono" style="margin: 22px 0 0; color: rgba(246,239,227,.85)">{{countLine}} · Swipe</p>
+</div>
+<div class="rail" style="display: flex; gap: 12px; overflow-x: auto; margin-top: 12px; padding: 0 20px">
+<sc-for list="{{picks}}" as="p" hint-placeholder-count="4">
+<article style="flex: 0 0 210px; scroll-snap-align: start; display: flex; flex-direction: column">
+<div style="position: relative; aspect-ratio: 3 / 4; background: #441640">
+<sc-if value="{{p.hasImg}}" hint-placeholder-val="{{true}}"><a href="ProductMobile.dc.html" style="display: block; height: 100%"><img src="{{p.img}}" alt="{{p.name}}" style="width: 100%; height: 100%; object-fit: cover; object-position: {{p.pos}}; display: block"></a></sc-if>
+<sc-if value="{{p.noImg}}" hint-placeholder-val="{{false}}"><div class="mono" style="height: 100%; display: grid; place-items: center; text-align: center; color: rgba(246,239,227,.75); border: 1px dashed rgba(246,239,227,.35)">Image 08<br>to come</div></sc-if>
+<button class="ib" aria-label="Save {{p.name}}" style="position: absolute; top: 2px; right: 2px; color: #F6EFE3"><svg width="20" height="20" viewBox="0 0 24 24" fill="rgba(38,11,36,.35)" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button>
+</div>
+<span style="font-size: 12px; line-height: 1.35; margin-top: 10px; color: #E3C98A">{{p.why}}</span>
+<span class="mono" style="margin-top: 6px; color: #C9A24A; letter-spacing: .1em">[Designer] · [City]</span>
+<a href="ProductMobile.dc.html" style="color: #F6EFE3; text-decoration: none; font-size: 15px; line-height: 1.3; margin-top: 4px">{{p.name}}</a>
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 14px">[£ Price]</span><button class="ib" aria-label="Quick add {{p.name}}" style="margin-right: -12px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div>
+</article>
+</sc-for>
+</div>
+<p style="font-size: 13px; line-height: 1.5; margin: 20px 20px 0; padding-top: 14px; border-top: 1px solid rgba(246,239,227,.25); color: rgba(246,239,227,.85)">Picks use only the styles you choose and what you browse here. <a href="#">Manage</a> · <a href="#">How picks are ranked</a></p>
+</section>
+
+<section style="padding: 44px 20px">
+<div class="mono" style="padding: 10px 0; border-top: 3px solid #260B24">04 · The designers</div>
+<h2 class="disp" style="font-size: 40px; margin-top: 10px">From local ateliers to global wardrobes</h2>
+<figure style="margin: 22px 0 0">
+<img src="/_blob/536c195cab49ed7ee4ceac5b71abce96" alt="A designer standing at her cutting table among bolts of woven and dyed fabric" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 40% 40%; display: block">
+<figcaption style="margin-top: 10px; font-size: 14px"><span class="mono" style="font-size: 10px">In the atelier · </span>[Designer name], [City]. [One line: the technique, the material, the atelier.]</figcaption>
+</figure>
+<ol style="list-style: none; margin: 24px 0 0; padding: 0; border-top: 1px solid #260B24">
+<sc-for list="{{designers}}" as="d" hint-placeholder-count="5">
+<li style="border-bottom: 1px solid #260B24"><a href="#" style="display: flex; gap: 14px; align-items: center; min-height: 88px; padding: 10px 0; color: #260B24; text-decoration: none">
+<img src="{{d.img}}" alt="" style="width: 64px; height: 64px; object-fit: cover; object-position: {{d.pos}}; flex: none; display: block">
+<span style="flex: 1; min-width: 0"><span class="disp" style="display: block; font-size: 22px">[Designer]</span><span class="mono" style="display: block; margin-top: 4px">[City], [Country]{{d.tag}}</span><span style="display: block; font-size: 14px; line-height: 1.35; margin-top: 2px">{{d.story}}</span></span>
+<span aria-hidden="true" style="font-size: 18px">↗</span>
+</a></li>
+</sc-for>
+</ol>
+<a class="btn" href="#" style="margin-top: 24px">All designers ↗</a>
+</section>
+
+<section style="padding: 0 20px 44px">
+<div style="border: 1px solid #260B24">
+<div class="mono" style="padding: 10px 14px; background: #260B24; color: #F6EFE3">05 · Shop with confidence</div>
+<div style="padding: 4px 14px 14px">
+<div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid rgba(38,11,36,.25)"><span class="disp" style="font-size: 28px; width: 32px; color: #441640">01</span><div><div style="font-weight: 600; font-size: 17px">Curated designers</div><div style="font-size: 14px">Every designer applies and is approved before they sell here.</div></div></div>
+<div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid rgba(38,11,36,.25)"><span class="disp" style="font-size: 28px; width: 32px; color: #441640">02</span><div><div style="font-weight: 600; font-size: 17px">Shipped from the atelier</div><div style="font-size: 14px">Each atelier packs and ships your piece directly.</div></div></div>
+<div style="display: flex; gap: 14px; padding: 14px 0 6px"><span class="disp" style="font-size: 28px; width: 32px; color: #441640">03</span><div><div style="font-weight: 600; font-size: 17px">Clear terms on every piece</div><div style="font-size: 14px">Delivery times, duties and returns are shown on every piece before you buy.</div></div></div>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; text-underline-offset: 4px">Shipping &amp; duties ↗</a>
+</div>
+</div>
+</section>
+
+<section class="dk" style="background: #441640; color: #F6EFE3; padding: 44px 20px">
+<div class="mono" style="color: #E3C98A">06 · For designers of African heritage</div>
+<p class="disp" style="font-size: 44px; font-weight: 800; margin-top: 14px">African fashion doesn't need validation.</p>
+<p class="disp" style="font-size: 44px; font-weight: 800; margin-top: 6px; color: #E3C98A">It needs distribution.</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 24px">
+<div style="border-top: 2px solid #E3C98A; padding-top: 10px"><div class="mono" style="color: #E3C98A">01</div><div style="font-size: 14px; line-height: 1.35; margin-top: 4px">Apply &amp; get approved</div></div>
+<div style="border-top: 2px solid #E3C98A; padding-top: 10px"><div class="mono" style="color: #E3C98A">02</div><div style="font-size: 14px; line-height: 1.35; margin-top: 4px">List your collection</div></div>
+<div style="border-top: 2px solid #E3C98A; padding-top: 10px"><div class="mono" style="color: #E3C98A">03</div><div style="font-size: 14px; line-height: 1.35; margin-top: 4px">Orders come to you</div></div>
+</div>
+<p style="margin: 18px 0 0; font-size: 15px">No upfront fee. You set your price and your commission.</p>
+<blockquote style="margin: 26px 0 0; padding: 18px 0 0; border-top: 1px solid rgba(246,239,227,.3)">
+<p style="margin: 0; font-size: 20px; line-height: 1.4">“[Testimonial from a founding designer, in their own words.]”</p>
+<footer style="display: flex; align-items: center; gap: 12px; margin-top: 14px"><img src="/_blob/536c195cab49ed7ee4ceac5b71abce96" alt="" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover; object-position: 44% 28%"><span class="mono" style="color: #E3C98A">[Name] · [Atelier city]</span></footer>
+</blockquote>
+<a class="btn btn-gd" href="https://mailchi.mp/42ebf2576af2/mapmode-designers-application" style="margin-top: 26px">Apply to the founding cohort ↗</a>
+<p class="mono" style="margin: 12px 0 0; text-align: center; color: rgba(246,239,227,.85)">Places are limited</p>
+</section>
+
+<section style="padding: 44px 20px">
+<div class="mono" style="padding: 10px 0; border-top: 3px solid #260B24">07 · Email</div>
+<h2 class="disp" style="font-size: 40px; margin-top: 10px">New edits, first</h2>
+<p style="font-size: 16px; margin: 10px 0 0">Early access to new edits and designer launches.</p>
+<label for="emb" class="mono" style="display: block; margin-top: 22px">Email address</label>
+<div style="display: flex; border-bottom: 2px solid #260B24">
+<input id="emb" type="email" autocomplete="email" placeholder="you@example.com" style="flex: 1; min-width: 0; height: 56px; padding: 0; border: 0; background: transparent; font: 22px 'Instrument Sans', sans-serif; color: #260B24">
+<button class="ib" aria-label="Sign up" style="width: 56px; height: 56px; color: #260B24"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></button>
+</div>
+<label style="display: flex; gap: 12px; align-items: flex-start; margin-top: 16px; font-size: 14px; line-height: 1.45; cursor: pointer"><input type="checkbox" style="width: 20px; height: 20px; margin: 1px 0 0; flex: none; accent-color: #260B24">Send me Mapmode's new edits, designer launches and early access. Unsubscribe anytime.</label>
+<p style="margin: 10px 0 0; font-size: 13px">We'll email you to confirm. <a href="#">Privacy policy</a></p>
+</section>
+
+<footer class="dk" style="background: #260B24; color: #F6EFE3; padding: 40px 20px">
+<div style="display: inline-flex; flex-direction: column; gap: 3px"><span style="font: 700 24px/1 'Big Shoulders', sans-serif; letter-spacing: .22em">MAPMODE</span><span style="height: 2px; background: #F6EFE3"></span></div>
+<p class="mono" style="margin: 14px 0 0; color: #C9A24A">Curating the future of African fashion</p>
+<p class="mono" style="margin: 20px 0 0; color: rgba(246,239,227,.8)">Accordions, locale, payment marks and legal as in Version A</p>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"visitor":{"editor":"enum","options":["first","returning"],"default":"first"},"$preview":{"width":390,"height":6650}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { locale: true, open: 0, chip: 'wedding', who: 'all' };
+  }
+  renderVals() {
+    const I = {
+      hero: '/_blob/2fe2ded1fd9a70beb08aca3c6b7e7694', wed: '/_blob/4c75c93b9eb60611e0f83dad096732c1',
+      bold: '/_blob/4a348bf0acc468d19067ee4f70893ffc', tail: '/_blob/bf0ebdcd2de3dc458d784a2f232a0959',
+      aso: '/_blob/145faf491ca8f80eb9ab6202137242c8', men: '/_blob/758f895709e36d47bb8854d7aee1aaf2',
+      clutch: '/_blob/0d9cf4be464c0729ec829742f71e894c', des: '/_blob/536c195cab49ed7ee4ceac5b71abce96'
+    };
+    const s = this.state;
+    const returning = (this.props.visitor ?? 'first') === 'returning';
+    const editDefs = [
+      { img: I.wed, pos: '50% 35%', title: 'The wedding guest edit', alt: 'Two wedding guests at an evening reception' },
+      { img: I.bold, pos: '50% 25%', title: 'The bold print edit', alt: 'A man in a plum and gold geometric print set' },
+      { img: I.tail, pos: '50% 25%', title: 'The minimal tailoring edit', alt: 'A woman in a collarless cream suit' },
+      { img: I.aso, pos: '50% 30%', title: 'The everyday edit', alt: 'A woman in a striped woven jacket and trousers' }
+    ];
+    const edits = editDefs.map((e, i) => ({ ...e, n: '0' + (i + 1), open: s.open === i, expanded: s.open === i ? 'true' : 'false', toggle: () => this.setState({ open: s.open === i ? -1 : i }) }));
+    const items = [
+      { img: I.hero, pos: '68% 30%', name: 'Adire silk one-shoulder gown', g: 'w', t: ['wedding'], why: 'From The Wedding Guest edit' },
+      { img: I.wed, pos: '18% 45%', name: 'Aso-oke woven column gown', g: 'w', t: ['wedding', 'bold'], why: 'From The Wedding Guest edit' },
+      { img: I.wed, pos: '86% 40%', name: 'Ivory embroidered kaftan suit', g: 'm', t: ['wedding', 'tailoring'], why: 'Picked by [Tastemaker]' },
+      { img: I.clutch, pos: '50% 50%', name: 'Hand-beaded evening clutch', g: 'u', t: ['wedding', 'gifts'], why: 'Goes with the gowns above' },
+      { img: I.men, pos: '50% 30%', name: 'Plum linen embroidered two-piece', g: 'm', t: ['wedding', 'tailoring', 'everyday'], why: 'From edits by [Tastemaker]' },
+      { img: '', pos: '', name: 'Hammered brass cuff', g: 'u', t: ['wedding', 'gifts'], why: 'Something new for you' },
+      { img: I.aso, pos: '50% 35%', name: 'Aso-oke cropped jacket and trousers', g: 'w', t: ['bold', 'everyday'], why: 'From The Everyday edit' },
+      { img: I.bold, pos: '50% 28%', name: 'Geometric print silk shirt and trousers', g: 'm', t: ['bold', 'everyday'], why: 'From The Bold Print edit' },
+      { img: I.tail, pos: '50% 28%', name: 'Collarless suit with raffia cuffs', g: 'w', t: ['tailoring', 'everyday'], why: 'From The Minimal Tailoring edit' }
+    ];
+    const chipDefs = [['wedding', 'A wedding', 'a wedding'], ['bold', 'Bold print', 'bold print'], ['tailoring', 'Minimal tailoring', 'clean tailoring'], ['everyday', 'Everyday', 'every day'], ['gifts', 'Gifts under [£X]', 'a gift']];
+    const chips = chipDefs.map(([k, label], i) => ({ n: '0' + (i + 1), label, on: s.chip === k, pressed: s.chip === k ? 'true' : 'false', pick: () => this.setState({ chip: k }) }));
+    const whoDefs = [['w', 'Womenswear'], ['m', 'Menswear'], ['all', 'All']];
+    const who = whoDefs.map(([k, label]) => ({ label, on: s.who === k, off: s.who !== k, pick: () => this.setState({ who: k }) }));
+    const picks = items.filter(it => it.t.includes(s.chip) && (s.who === 'all' || it.g === s.who || it.g === 'u')).slice(0, 6).map(it => ({ ...it, hasImg: !!it.img, noImg: !it.img }));
+    return {
+      showLocale: s.locale,
+      dismissLocale: () => this.setState({ locale: false }),
+      stylistEyebrow: returning ? 'Picked for you' : 'Your stylist',
+      editCount: edits.length,
+      edits,
+      thumbs: [
+        { img: I.hero, pos: '68% 30%', name: 'Adire silk one-shoulder gown' },
+        { img: I.wed, pos: '18% 45%', name: 'Aso-oke woven column gown' },
+        { img: I.wed, pos: '86% 40%', name: 'Ivory embroidered kaftan suit' },
+        { img: I.clutch, pos: '50% 50%', name: 'Hand-beaded evening clutch' }
+      ],
+      sentence: (chipDefs.find(c => c[0] === s.chip) || chipDefs[0])[2],
+      chips, who, picks,
+      countLine: picks.length + (picks.length === 1 ? ' pick' : ' picks'),
+      designers: [
+        { img: I.men, pos: '50% 22%', tag: ' · Founding', story: '[One line: hand-embroidered linen tailoring]' },
+        { img: I.clutch, pos: '50% 50%', tag: '', story: '[One line: glass-bead evening bags]' },
+        { img: I.aso, pos: '50% 22%', tag: ' · Founding', story: '[One line: hand-woven aso-oke]' },
+        { img: I.bold, pos: '50% 18%', tag: '', story: '[One line: hand-drawn prints on silk]' },
+        { img: I.tail, pos: '50% 20%', tag: '', story: '[One line: tailoring with raffia detail]' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mapmode · Home</title>
+<meta name="claude:search" content="Home page concept for Mapmode, a curated African fashion marketplace. A dark aubergine editorial site with a spotlit dress form hero, a scrolling ticker, a stylist card deck and curated edits with a piece list. Reads like a luxury fashion magazine landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>@font-face{font-family:"DM Serif Display";font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/dm-serif-display-latin-400-normal.woff2) format("woff2")}@font-face{font-family:"DM Serif Display";font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/dm-serif-display-latin-400-italic.woff2) format("woff2")}@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/instrument-sans-latin-400-normal.woff2) format("woff2")}@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/instrument-sans-latin-500-normal.woff2) format("woff2")}@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/instrument-sans-latin-600-normal.woff2) format("woff2")}</style>
+<script>window.__resources={"https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js":"js/react.production.min.js","https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js":"js/react-dom.production.min.js"};</script>
+<script src="js/dc-runtime.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;background:#F6EFE3}
+a{color:inherit}
+img{display:block}
+.serif{font-family:'DM Serif Display',Georgia,serif;font-weight:400;letter-spacing:-0.005em}
+.lab{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.wrap{max-width:1312px;margin:0 auto;padding:0 64px}
+.ease{transition:all .5s cubic-bezier(.2,.7,.1,1)}
+.zoom{overflow:hidden}.zoom img{transition:transform .9s cubic-bezier(.2,.7,.1,1)}.zoom:hover img{transform:scale(1.04)}
+.swap-a{animation:wordA .4s cubic-bezier(.05,.7,.1,1) both}.swap-b{animation:wordB .4s cubic-bezier(.05,.7,.1,1) both}
+.ticker-run{animation:tick 90s linear infinite}
+.tilt{position:absolute;left:50%;top:50%;width:120px;height:150px;object-fit:cover;margin:-75px 0 0 -60px;transform:rotate(-7deg);box-shadow:0 18px 40px rgba(38,11,36,.28);border:6px solid #F6EFE3;z-index:1;pointer-events:none}
+@supports (animation-timeline: scroll()){.tilt{animation:tiltR linear both;animation-timeline:scroll();animation-range:400px 1600px}}
+@keyframes tiltR{from{transform:rotate(-9deg)}to{transform:rotate(4deg)}}.ticker:hover .ticker-run,.paused .ticker-run{animation-play-state:paused}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.slot{color:#E3C98A;background:none;border:0;padding:0;cursor:pointer;border-bottom:2px solid rgba(227,201,138,.5);transition:border-color .12s,border-width .12s}.slot:hover,.slot[aria-expanded="true"]{border-bottom:3px solid #C9A24A}
+.menu{animation:menuIn .18s cubic-bezier(.05,.7,.1,1) both}.opt{transition:background .15s,color .15s}.opt:hover{border-color:#E3C98A!important}
+@keyframes menuIn{from{opacity:0;transform:translateY(6px) scale(.98)}to{opacity:1;transform:none}}
+.bigword{position:absolute;left:50%;top:0;transform:translateX(-50%);z-index:0;font-size:clamp(120px,17vw,250px);line-height:1;white-space:nowrap;color:transparent;-webkit-text-stroke:1.2px rgba(227,201,138,.4);pointer-events:none}
+.notch{clip-path:polygon(0 0,calc(100% - 44px) 0,100% 44px,100% 100%,44px 100%,0 calc(100% - 44px))}
+.notch button{right:auto!important;left:12px!important;top:12px!important}
+.deck-wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:48px;align-items:center;padding-top:90px}
+.deck{position:relative;height:540px;perspective:1400px}
+.card{position:absolute;left:50%;top:50%;width:330px;height:440px;margin:-220px 0 0 -165px;padding:0;border:0;background:none;cursor:pointer;transition:transform .7s cubic-bezier(.2,.7,.1,1),filter .7s,opacity .7s;transform-style:preserve-3d}
+.round{width:52px;height:52px;border-radius:50%;border:1px solid rgba(246,239,227,.45);background:none;color:#F6EFE3;font-size:18px;cursor:pointer;transition:background .2s,color .2s}.round:hover,.round-pill:hover{background:#F6EFE3!important;color:#260B24!important}
+.deal-a .card{animation:fadeA .6s both}.deal-b .card{animation:fadeB .6s both}
+@keyframes fadeA{from{opacity:0}}@keyframes fadeB{from{opacity:0}}
+@media (max-width:980px){.deck-wrap{grid-template-columns:1fr}.deck{height:440px}.card{width:250px;height:333px;margin:-166px 0 0 -125px}.stamp,.side{display:none}}
+.ec-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 40px;margin-top:56px}
+.ec{display:block;text-decoration:none;color:#260B24}
+.ec:hover .ec-mosaic{transform:translateY(-6px)}.ec-mosaic{transition:transform .5s cubic-bezier(.2,.7,.1,1)}
+.ec-mosaic{position:relative;display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:clamp(300px,30vw,440px)}
+.ec-big{grid-row:1/3;display:block}.ec-big img,.ec-small img{width:100%;height:100%;object-fit:cover;display:block}
+.ec-small{display:block;overflow:hidden;transition:transform .45s cubic-bezier(.22,1,.36,1);box-shadow:0 10px 24px rgba(38,11,36,.12)}
+.ec:hover .ec-big img{transform:scale(1.04)}
+.ec:hover .ec-s1{transform:translate(10px,-8px) rotate(3deg)}.ec:hover .ec-s2{transform:translate(14px,6px) rotate(-3deg)}
+.ec-meta{display:block;padding-top:22px}
+.ec-av{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#441640;color:#F6EFE3;font-size:13px;font-weight:600;letter-spacing:.04em}
+.ec-shop{margin-left:auto;font-size:14px;font-weight:600;color:#260B24;border-bottom:1px solid #260B24;padding-bottom:2px;transition:gap .3s}
+.ec:hover .ec-shop{border-bottom-color:#C9A24A}
+.ec-grid>.ec:nth-child(2){animation-delay:.08s}.ec-grid>.ec:nth-child(3){animation-delay:.16s}.ec-grid>.ec:nth-child(4){animation-delay:.24s}
+@media (max-width:860px){.ec-grid{grid-template-columns:1fr;gap:48px}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes dealA{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes wordA{from{opacity:0;transform:translateY(.35em)}to{opacity:1;transform:none}}
+@keyframes wordB{from{opacity:0;transform:translateY(.35em)}to{opacity:1;transform:none}}
+@supports (animation-timeline: view()){.reveal{animation:dealA linear both;animation-timeline:view();animation-range:entry 5% entry 45%}}
+.hd{position:sticky;top:0;z-index:30;height:0;overflow:visible}
+.hd-bar{height:96px;box-sizing:border-box;display:flex;align-items:center;gap:40px;padding:0 max(64px,calc((100% - 1312px) / 2 + 64px));color:#F6EFE3;animation:hdIn .9s .1s cubic-bezier(.2,.7,.1,1) both}
+@supports (animation-timeline: scroll()){.hd-bar{animation:hdIn .9s .1s cubic-bezier(.2,.7,.1,1) both,hdS linear both;animation-timeline:auto,scroll();animation-range:normal,0px 80px}}
+@keyframes hdIn{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+@keyframes hdS{from{background:rgba(23,5,21,0);height:96px;box-shadow:0 1px 0 rgba(246,239,227,0)}to{background:rgba(23,5,21,.94);height:72px;box-shadow:0 1px 0 rgba(246,239,227,.12)}}
+.hd-logo{display:inline-flex;flex-direction:column;gap:5px;text-decoration:none;color:inherit}
+.hd-logo span{font-size:19px;font-weight:500;letter-spacing:.32em;line-height:1}.hd-logo i{display:block;height:3px;width:calc(100% - .32em);background:currentColor}
+.hd-nav{margin-left:auto;display:flex;gap:44px;font-size:14px;font-weight:500;letter-spacing:.02em}
+.hd-link{position:relative;padding:10px 0;color:inherit;text-decoration:none;opacity:.88;transition:opacity .2s}.hd-link:hover{opacity:1}
+.hd-link::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:1px;background:#E3C98A;transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.1,1)}.hd-link:hover::after{transform:scaleX(1)}
+.hd-tools{display:flex;align-items:center;gap:4px}
+.hd-ic{position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer;transition:background .2s}.hd-ic:hover{background:rgba(246,239,227,.1)}
+.hd-badge{position:absolute;top:6px;right:4px;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border-radius:8px;background:#E3C98A;color:#260B24;font-size:10px;font-weight:600;line-height:16px;text-align:center}
+@media (max-width:1000px){.hd-nav{display:none}.hd-tools{margin-left:auto}}
+.hero{position:relative;height:940px;background:#170515;color:#F6EFE3;overflow:hidden}
+.hero-spot{position:absolute;left:50%;top:-220px;width:1200px;height:1200px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(120,44,104,.55),rgba(68,22,64,.28) 45%,rgba(23,5,21,0) 78%);pointer-events:none}
+.deck-light{position:absolute;left:50%;top:-112px;height:640px;width:auto;max-width:none;transform:translateX(-50%);pointer-events:none;z-index:0}
+@media (max-width:980px){.deck{margin-top:40px}.deck-light{top:-68px;height:484px}}
+.hero-light{position:absolute;left:50%;top:-26px;height:940px;width:auto;max-width:none;transform:translateX(-50%);mix-blend-mode:screen;pointer-events:none;z-index:0;animation:fadein 1.4s both}
+.hero-stage{position:relative;height:100%}
+.hero-word{position:absolute;left:50%;top:100px;transform:translateX(-50%);z-index:1;white-space:nowrap;line-height:.86;color:#F6EFE3;letter-spacing:-.02em;pointer-events:none}
+.hero-floor{position:absolute;left:50%;bottom:62px;width:380px;height:50px;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(0,0,0,.75),rgba(0,0,0,0) 66%);z-index:1}
+.hero-garment{position:absolute;left:50%;bottom:76px;transform:translateX(-50%);z-index:2;width:auto;max-width:46%;object-fit:contain;filter:drop-shadow(0 34px 38px rgba(0,0,0,.5))}
+.hero-vig{position:absolute;inset:0;z-index:3;background:radial-gradient(ellipse 70% 62% at 50% 46%,rgba(23,5,21,0) 55%,rgba(10,2,9,.7) 100%);pointer-events:none}
+.hero-grain{position:absolute;inset:0;z-index:4;background:url(assets/grain.png) repeat;background-size:256px;opacity:.07;mix-blend-mode:overlay;pointer-events:none}
+.hero-left{position:absolute;left:0;top:452px;width:300px;z-index:6}
+.hero-right{position:absolute;right:0;top:460px;width:270px;text-align:right;z-index:6}
+.pill-o{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 24px;border:1px solid rgba(246,239,227,.7);border-radius:999px;color:#F6EFE3;text-decoration:none;font-size:14px;font-weight:500;transition:background .25s,color .25s,border-color .25s}.pill-o:hover{background:#F6EFE3;color:#260B24;border-color:#F6EFE3}
+.hero-card{position:absolute;left:50%;bottom:112px;width:380px;margin-left:-190px;z-index:6;box-sizing:border-box;padding:20px 20px 18px;border-radius:20px;background:rgba(46,14,42,.38);-webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%);border:1px solid rgba(246,239,227,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 30px 60px rgba(0,0,0,.35)}
+.bag-btn{display:flex;align-items:center;justify-content:center;gap:10px;height:48px;border-radius:999px;background:#F6EFE3;color:#260B24;text-decoration:none;font-weight:600;font-size:15px;transition:background .25s}.bag-btn:hover{background:#E3C98A}
+.hero-count{position:absolute;left:0;bottom:56px;z-index:6;display:flex;flex-direction:column;gap:12px}
+.h2-track{display:block;width:140px;height:2px;border-radius:2px;background:rgba(246,239,227,.2);overflow:hidden}
+.h2-fill{display:block;height:100%;width:100%;background:#E3C98A;transform-origin:0 50%}
+.hero-paused .h2-fill{animation-play-state:paused}
+.h2-pause{align-self:flex-start;width:36px;height:36px;border-radius:50%;border:1px solid rgba(246,239,227,.35);background:none;color:#F6EFE3;font-size:11px;cursor:pointer}
+.hero-dots{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:2px;z-index:6}
+.dotb{width:28px;height:28px;display:grid;place-items:center;border:0;background:none;padding:0;cursor:pointer}
+.dot{display:block;width:7px;height:7px;border-radius:99px;background:rgba(246,239,227,.38);transition:width .45s cubic-bezier(.2,.7,.1,1),background .3s}.dot.on{width:24px;background:#E3C98A}
+.h2-prev{position:absolute;right:0;bottom:56px;z-index:6;display:flex}
+.h2-mini{width:92px;height:116px;margin-left:-18px;padding:6px;border:1px solid rgba(246,239,227,.25);border-radius:10px;background:#441640;cursor:pointer;box-shadow:0 14px 28px rgba(0,0,0,.4);transition:transform .4s cubic-bezier(.2,.7,.1,1)}
+.h2-mini:hover{transform:translateY(-6px) rotate(0deg)!important}.h2-mini img{width:100%;height:100%;object-fit:contain}
+.pA{animation:prog 6s linear both}.pB{animation:prog2 6s linear both}
+@keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes prog2{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.wA{animation:wordIn .9s cubic-bezier(.2,.7,.1,1) both}.wB{animation:wordIn2 .9s cubic-bezier(.2,.7,.1,1) both}
+@keyframes wordIn{from{opacity:0;transform:translate(-50%,40px)}to{opacity:1;transform:translate(-50%,0)}}@keyframes wordIn2{from{opacity:0;transform:translate(-50%,40px)}to{opacity:1;transform:translate(-50%,0)}}
+.hero-count .wA,.hero-count .wB{animation-name:dealA}
+.gA{animation:gIn 1s cubic-bezier(.2,.7,.1,1) both}.gB{animation:gIn2 1s cubic-bezier(.2,.7,.1,1) both}
+@keyframes gIn{from{opacity:0;transform:translateX(-50%) scale(1.04)}to{opacity:1;transform:translateX(-50%) scale(1)}}@keyframes gIn2{from{opacity:0;transform:translateX(-50%) scale(1.04)}to{opacity:1;transform:translateX(-50%) scale(1)}}
+.cA{animation:fadein .6s .15s both}.cB{animation:fadeB2 .6s .15s both}@keyframes fadeB2{from{opacity:0}to{opacity:1}}
+@media (max-width:980px){.hero{height:820px}.hero-left,.hero-right,.h2-prev,.hero-count{display:none}.hero-word{top:130px}.hero-card{width:auto;left:0;right:0;margin-left:0;bottom:64px}.hero-garment{max-width:86%}}
+.st-a{animation:stA .55s cubic-bezier(.22,1,.36,1) both}.st-b{animation:stB .55s cubic-bezier(.22,1,.36,1) both}
+@keyframes stA{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}@keyframes stB{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
+@keyframes ghostA{from{opacity:0;transform:translate(-46%,0)}to{opacity:1;transform:translate(-50%,0)}}@keyframes ghostB{from{opacity:0;transform:translate(-46%,0)}to{opacity:1;transform:translate(-50%,0)}}
+.eds{background:#120411;color:#F6EFE3}
+.eds-stage{position:relative;height:740px;margin-top:64px;overflow:hidden;background:#0D020C}
+.eds-img{position:absolute;right:0;top:0;width:66%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 42%,#000 80%,rgba(0,0,0,.18) 100%);mask-image:linear-gradient(90deg,transparent 0%,#000 42%,#000 80%,rgba(0,0,0,.18) 100%)}
+.eds-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(13,2,12,.92) 0%,rgba(13,2,12,0) 42%),linear-gradient(180deg,rgba(13,2,12,.55) 0%,rgba(13,2,12,0) 22%)}
+.eds-ghost{position:absolute;left:2%;top:96px;z-index:1;font-family:'DM Serif Display',Georgia,serif;font-size:clamp(170px,19vw,280px);line-height:1;letter-spacing:-.01em;color:rgba(246,239,227,.09);white-space:nowrap;pointer-events:none}
+.eds-in{position:absolute;inset:0;z-index:2;max-width:1312px;margin:0 auto;padding:0 64px;box-sizing:border-box}
+.eds-copy{position:absolute;left:64px;top:150px;width:min(540px,48%)}
+.eds-dots{display:flex;align-items:center;gap:2px;margin:0 0 6px -9px}
+.eds-dotb{width:24px;height:24px;display:grid;place-items:center;border:0;background:none;padding:0;cursor:pointer}
+.eds-dot{display:block;width:6px;height:6px;border-radius:50%;background:rgba(246,239,227,.38);transition:background .3s,transform .3s}.eds-dot.on{background:#E3C98A;transform:scale(1.35)}
+.eds-title{margin:14px 0 0;font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(52px,5.4vw,78px);line-height:1;color:#E3C98A}
+.eds-sub{margin:16px 0 0;font-size:22px;line-height:1.4;color:#F6EFE3;max-width:460px}
+.eds-actions{display:flex;align-items:center;gap:14px;margin-top:34px}
+.pill-c{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 24px;border-radius:999px;background:#F6EFE3;color:#260B24;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;transition:background .25s}.pill-c:hover{background:#E3C98A}
+.circ{width:48px;height:48px;border-radius:50%;border:1px solid rgba(246,239,227,.45);display:grid;place-items:center;background:none;color:#F6EFE3;cursor:pointer;transition:background .25s,color .25s}.circ:hover{background:#F6EFE3;color:#260B24}
+.eds-vert{position:absolute;right:52px;top:56px;writing-mode:vertical-rl;font-family:'DM Serif Display',Georgia,serif;font-size:50px;line-height:1;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(246,239,227,.5)}
+.eds-side{position:absolute;right:70px;bottom:250px;writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:rgba(246,239,227,.72);white-space:nowrap}
+.eds-strip{position:absolute;left:64px;right:64px;bottom:0;height:212px;display:grid;grid-template-columns:230px minmax(0,1fr) 230px 92px}
+.eds-thumb{position:relative;display:block;overflow:hidden;background:#1A0618}
+.eds-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.1,1)}.eds-thumb:hover img{transform:scale(1.05)}
+.eds-plus{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;border:1px solid rgba(246,239,227,.5);background:rgba(13,2,12,.55);color:#F6EFE3;font-size:18px;line-height:1;display:grid;place-items:center}
+.eds-cap{position:absolute;left:12px;right:12px;bottom:10px;font-size:12px;line-height:1.3;color:#F6EFE3;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.eds-facts{position:relative;padding:24px 30px 22px;background:rgba(26,6,24,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.eds-fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:20px}
+.eds-arrows{position:absolute;top:18px;right:20px;display:flex;gap:8px}
+.eds-arr{width:32px;height:32px;border-radius:50%;border:1px solid rgba(246,239,227,.4);background:none;color:#F6EFE3;cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}.eds-arr:hover,.eds-arr.solid{background:#F6EFE3;color:#260B24}
+.eds-next{border:0;background:#E3C98A;color:#260B24;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .25s}.eds-next:hover{background:#F6EFE3}
+.eds-next span{writing-mode:vertical-rl;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+.st-a .eds-img{animation:imgA .9s cubic-bezier(.2,.7,.1,1) both}.st-b .eds-img{animation:imgB .9s cubic-bezier(.2,.7,.1,1) both}
+@keyframes imgA{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}@keyframes imgB{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+.st-a .eds-copy,.st-a .eds-ghost{animation:copyA .7s cubic-bezier(.2,.7,.1,1) both}.st-b .eds-copy,.st-b .eds-ghost{animation:copyB .7s cubic-bezier(.2,.7,.1,1) both}
+@keyframes copyA{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}@keyframes copyB{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.eds-table{padding-top:80px;padding-bottom:120px}
+.ed-head,.ed-row{display:grid;grid-template-columns:52px minmax(0,2.4fr) minmax(0,1.6fr) 96px 28px;gap:16px;align-items:center;padding:0 16px}
+.ed-head{padding-bottom:14px;border-bottom:1px solid rgba(246,239,227,.7);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:rgba(246,239,227,.7)}
+.ed-row{min-height:72px;border-bottom:1px solid rgba(246,239,227,.16);color:#F6EFE3;text-decoration:none;transition:background .25s,color .25s}
+.ed-row.hot{background:#E3C98A;color:#260B24}.ed-row.hot .ed-mk{color:#4A2C44}
+.ed-mk{font-size:14px;color:rgba(246,239,227,.72)}
+@media (max-width:980px){.eds-stage{height:auto;min-height:760px}.eds-img{width:100%;-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent 85%);mask-image:linear-gradient(180deg,#000 40%,transparent 85%);height:60%}.eds-in{position:relative;padding:0 20px}.eds-copy{position:relative;left:0;top:0;width:auto;padding-top:360px}.eds-vert,.eds-side,.eds-ghost{display:none}.eds-strip{position:relative;left:0;right:0;height:auto;margin-top:32px;grid-template-columns:1fr 1fr}.eds-facts{grid-column:1/-1;order:-1}.eds-thumb{height:200px}.eds-next{display:none}.ed-head,.ed-row{grid-template-columns:32px minmax(0,1fr) 72px 16px}.ed-head span:nth-child(3),.ed-row span:nth-child(3){display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow-x: clip; background: #F6EFE3; color: #260B24; font-family: 'Instrument Sans', sans-serif" data-canvas-width="1440" data-canvas-height="4300" data-document-role="page" data-label="Home — desktop">
+
+<header class="hd">
+<div class="hd-bar">
+<a href="#" aria-label="Mapmode home" class="hd-logo"><span>MAPMODE</span><i></i></a>
+<nav aria-label="Main" class="hd-nav"><a href="#edits" class="hd-link">Edits</a><a href="#" class="hd-link">Designers</a><a href="#" class="hd-link">New in</a><a href="#" class="hd-link">For designers</a></nav>
+<div class="hd-tools">
+<button class="hd-ic" aria-label="Search"><svg width="19" height="19" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></button>
+<button class="hd-ic" aria-label="Bag, 2 items"><svg width="19" height="19" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 13H6z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg><span class="hd-badge">2</span></button>
+<button class="hd-ic" aria-label="Menu: all categories, language and currency"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M9 12h11M14 17h6"></path></svg></button>
+</div>
+</div>
+</header>
+
+<section class="hero {{hpClass}}" sc-camel-on-mouse-enter="{{heroPause}}" sc-camel-on-mouse-leave="{{heroPlay}}">
+<span class="hero-spot" aria-hidden="true"></span><img class="hero-light" src="assets/spotlight.jpg" alt="" aria-hidden="true"><span class="hero-vig" aria-hidden="true"></span><span class="hero-grain" aria-hidden="true"></span>
+<div class="wrap" style="height: 100%">
+<div class="hero-stage">
+<span class="serif hero-word {{wordClass}}" aria-hidden="true" style="font-size: {{look.fs}}">{{look.word}}</span>
+<span class="hero-floor" aria-hidden="true"></span>
+<img class="hero-garment {{garmentClass}}" src="{{look.img}}" alt="{{look.alt}}" style="height: {{look.h}}">
+<div class="hero-left">
+<p class="lab" style="margin: 0 0 18px; color: #E3C98A">Issue one · Winter 2026</p>
+<h1 class="serif" style="margin: 0 0 28px; font-size: 44px; line-height: 1.06; font-weight: 400">Discover African fashion’s <em style="color: #E3C98A">new guard.</em></h1>
+<a href="#edits" class="pill-o">Explore the edits <span aria-hidden="true">↗</span></a>
+</div>
+<div class="hero-right">
+<p style="margin: 0 0 18px; font-size: 15px; line-height: 1.65; color: #EADFD3">The first curated marketplace dedicated to African fashion, edited by people whose taste you trust.</p>
+<a href="#stylist" style="font-size: 15px; color: #F6EFE3; text-underline-offset: 6px">Find my style</a>
+</div>
+<div class="hero-card {{cardClass}}">
+<p class="lab" style="margin: 0 0 10px; font-size: 11px; color: #E3C98A">{{look.tag}}</p>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><p class="serif" style="margin: 0; font-size: 26px; line-height: 1.1">{{look.name}}</p><p style="margin: 0; font-size: 20px; font-weight: 600; white-space: nowrap">{{look.price}}</p></div>
+<p style="margin: 6px 0 16px; font-size: 13px; color: #D9C9D3">{{look.maker}}</p>
+<a href="#" class="bag-btn"><svg width="17" height="17" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 13H6z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg> Add to bag</a>
+</div>
+<div class="hero-count">
+<span class="h2-track"><span class="h2-fill {{progClass}}"></span></span>
+<button sc-camel-on-click="{{heroToggle}}" aria-label="{{heroLabel}}" class="h2-pause">{{heroIcon}}</button>
+</div>
+<div class="hero-dots" role="group" aria-label="Looks">
+<sc-for list="{{dots}}" as="d" hint-placeholder-count="5"><button class="dotb" sc-camel-on-click="{{d.go}}" aria-label="{{d.label}}" aria-current="{{d.cur}}"><span class="{{d.cls}}"></span></button></sc-for>
+</div>
+<div class="h2-prev">
+<sc-for list="{{nextLooks}}" as="n" hint-placeholder-count="2">
+<button class="h2-mini" sc-camel-on-click="{{n.go}}" aria-label="Show {{n.name}}" style="transform: {{n.rot}}"><img src="{{n.img}}" alt=""></button>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+<div class="ticker {{tickerClass}}" aria-label="From ateliers in Lagos, Accra, Dakar, Nairobi, Johannesburg, Abidjan and Kigali to wardrobes in London, Paris and New York" style="position: relative; border-bottom: 1px solid #DDD0C0; overflow: hidden; white-space: nowrap">
+<button sc-camel-on-click="{{toggleTicker}}" aria-label="{{tickerLabel}}" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); z-index: 2; width: 36px; height: 36px; border-radius: 50%; border: 1px solid #CDBFAF; background: #F6EFE3; color: #441640; font-size: 11px; cursor: pointer">{{tickerIcon}}</button>
+<div class="ticker-run serif" aria-hidden="true" style="display: inline-block; padding: 34px 0; font-size: 116px; line-height: 1; color: #E0D4C6">Lagos · Accra · Dakar · Nairobi · Johannesburg · Abidjan · Kigali · London · Paris · New York · Lagos · Accra · Dakar · Nairobi · Johannesburg · Abidjan · Kigali · London · Paris · New York · </div>
+<img class="tilt" src="assets/draped-hand-woven-gown.jpg" alt="" aria-hidden="true">
+</div>
+
+<section id="edits" class="eds">
+<div class="wrap" style="padding-top: 112px">
+<div class="reveal" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 64px">
+<div style="flex: 1 1 520px; min-width: 0">
+<p class="lab" style="margin: 0 0 22px; color: #E3C98A">In this issue</p>
+<h2 class="serif" style="margin: 0; font-size: clamp(44px, 5vw, 68px); line-height: 1; font-weight: 400">Curated by people, <em>not algorithms.</em></h2>
+</div>
+<p style="flex: 0 1 380px; margin: 0; font-size: 17px; line-height: 1.6; color: rgba(246, 239, 227, 0.78)">Four edits, each chosen by a tastemaker. They earn a commission set by the designer, so the people behind every piece get paid.</p>
+</div>
+</div>
+<div class="eds-stage {{stageClass}}" role="region" aria-roledescription="carousel" aria-label="Edits in this issue">
+<img class="eds-img" src="{{ed.hero}}" alt="{{ed.heroAlt}}" style="object-position: {{ed.heroPos}}">
+<span class="eds-shade" aria-hidden="true"></span>
+<span class="eds-ghost" aria-hidden="true">{{ed.ghost}}</span>
+<div class="eds-in">
+<div class="eds-copy" aria-live="polite">
+<div class="eds-dots" role="group" aria-label="Choose an edit"><sc-for list="{{edDots}}" as="dd" hint-placeholder-count="4"><button class="eds-dotb" aria-label="{{dd.label}}" aria-current="{{dd.cur}}" sc-camel-on-click="{{dd.go}}"><span class="{{dd.cls}}"></span></button></sc-for></div>
+<p class="lab" style="margin: 0; font-size: 12px; color: rgba(246, 239, 227, 0.8)">{{ed.num}} · {{ed.first}}’s edit</p>
+<h3 class="eds-title">{{ed.title}}</h3>
+<p class="eds-sub">{{ed.quote}}</p>
+<div class="eds-actions"><a href="#" class="pill-c"><svg width="15" height="15" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8h14l-1 13H6z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg> Shop the edit</a><button class="circ" aria-label="Save {{ed.title}}"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"></path></svg></button></div>
+</div>
+<span class="eds-vert" aria-hidden="true">{{ed.first}} · {{ed.city}}</span>
+<div class="eds-strip">
+<a href="#" class="eds-thumb" aria-label="{{ed.p1.name}}, {{ed.p1.price}}"><img src="{{ed.p1.img}}" alt="" style="object-position: {{ed.p1.pos}}"><span class="eds-plus" aria-hidden="true">+</span><span class="eds-cap">{{ed.p1.name}} · {{ed.p1.price}}</span></a>
+<div class="eds-facts">
+<p class="lab" style="margin: 0; font-size: 12px; color: #E3C98A">In this edit</p>
+<div class="eds-arrows"><button class="eds-arr" aria-label="Previous edit" sc-camel-on-click="{{prevEdit}}"><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button><button class="eds-arr solid" aria-label="Next edit" sc-camel-on-click="{{nextEdit}}"><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button></div>
+<div class="eds-fgrid">
+<div><p style="margin: 0; font-size: 15px; font-weight: 600">{{ed.curator}}, {{ed.role}}</p><p style="margin: 6px 0 12px; font-size: 13px; line-height: 1.5; color: rgba(246, 239, 227, 0.75)">Based in {{ed.city}}. {{ed.count}} pieces chosen from ateliers across the continent.</p><span aria-hidden="true" style="color: rgba(246, 239, 227, 0.7)">⟶</span></div>
+<div><p style="margin: 0; font-size: 15px; font-weight: 600">Affiliate edit</p><p style="margin: 6px 0 12px; font-size: 13px; line-height: 1.5; color: rgba(246, 239, 227, 0.75)">{{ed.first}} earns a commission set by each designer, so the people behind every piece get paid.</p><span aria-hidden="true" style="color: rgba(246, 239, 227, 0.7)">⟶</span></div>
+</div>
+</div>
+<a href="#" class="eds-thumb" aria-label="{{ed.p2.name}}, {{ed.p2.price}}"><img src="{{ed.p2.img}}" alt="" style="object-position: {{ed.p2.pos}}"><span class="eds-plus" aria-hidden="true">+</span><span class="eds-cap">{{ed.p2.name}} · {{ed.p2.price}}</span></a>
+<button class="eds-next" sc-camel-on-click="{{nextEdit}}" aria-label="Next edit: {{nextTitle}}"><span>Next · {{nextTitle}}</span></button>
+</div>
+</div>
+</div>
+<div class="wrap eds-table">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 28px">
+<div><p class="lab" style="margin: 0 0 12px; color: #E3C98A">The pieces</p><p class="serif" style="margin: 0; font-size: 36px; line-height: 1.1">In {{ed.title}}</p></div>
+<a href="#" class="pill-c"><span>Shop all {{ed.count}} pieces</span><span aria-hidden="true">↗</span></a>
+</div>
+<div class="ed-head"><span>No.</span><span>Piece</span><span>Atelier</span><span style="text-align: right">Price</span><span></span></div>
+<sc-for list="{{ed.rows}}" as="rw" hint-placeholder-count="4"><a href="#" class="ed-row {{rw.cls}}" sc-camel-on-mouse-enter="{{rw.enter}}" sc-camel-on-mouse-leave="{{rw.leave}}"><span class="lab">{{rw.n}}</span><span class="serif" style="font-size: 22px; line-height: 1.15">{{rw.name}}</span><span class="ed-mk">{{rw.maker}}</span><span style="text-align: right; font-size: 15px; font-weight: 600">{{rw.price}}</span><span aria-hidden="true" style="text-align: right">↗</span></a></sc-for>
+</div>
+</section>
+
+<section id="stylist" style="background: #260B24; color: #F6EFE3">
+<div class="wrap" style="padding-top: 112px; padding-bottom: 120px">
+<div class="reveal" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px">
+<div style="flex: 1 1 760px; min-width: 0">
+<p class="lab" style="margin: 0 0 28px; color: #E3C98A">Your stylist</p>
+<h2 class="serif" style="margin: 0; font-size: 72px; line-height: 1.12">I’m looking for
+<button sc-camel-on-click="{{openVibe}}" aria-haspopup="true" aria-expanded="{{vibeOpen}}" aria-label="Choose a style, now {{vibe}}" class="serif slot" style="font: inherit; font-style: italic"><span class="{{swapClass}}" style="display: inline-block">{{vibe}}</span></button>
+for
+<button sc-camel-on-click="{{openMoment}}" aria-haspopup="true" aria-expanded="{{momentOpen}}" aria-label="Choose a moment, now {{moment}}" class="serif slot" style="font: inherit; font-style: italic"><span class="{{swapClass}}" style="display: inline-block">{{moment}}</span></button>.
+</h2>
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+<div class="menu" role="listbox" aria-label="{{menuLabel}}" style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px">
+<sc-for list="{{menuItems}}" as="o" hint-placeholder-count="4"><button role="option" aria-selected="{{o.on}}" sc-camel-on-click="{{o.pick}}" class="opt" style="height: 46px; padding: 0 20px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: {{o.fg}}; font: inherit; font-size: 15px; cursor: pointer">{{o.label}}</button></sc-for>
+</div>
+</sc-if>
+<p style="margin: 28px 0 0; font-size: 16px; color: #D9C9D3">Tap the gold words to tell your stylist more. Picks come from this issue’s edits, chosen by real tastemakers.</p>
+</div>
+<button sc-camel-on-click="{{shuffle}}" class="ease round-pill" style="height: 52px; padding: 0 26px; border-radius: 999px; border: 1px solid rgba(246,239,227,0.45); background: none; color: #F6EFE3; font: inherit; font-size: 15px; cursor: pointer">Surprise me ↻</button>
+</div>
+<div style="position: relative; margin-top: 64px">
+<span class="serif bigword" aria-hidden="true">Discovery</span>
+<div class="deck-wrap">
+<div class="deck-info" aria-live="polite">
+<p class="serif" style="margin: 0; font-size: 120px; line-height: 0.9; color: #F6EFE3"><span class="{{swapClass}}" style="display: inline-block">{{curNum}}</span><span style="font-size: 26px; color: #D9C9D3; margin-left: 10px">/ {{total}}</span></p>
+<p style="margin: 26px 0 12px"><span style="display: inline-block; font-size: 12px; padding: 6px 12px; border: 1px solid rgba(227,201,138,0.55); border-radius: 999px; color: #E3C98A">{{cur.reason}}</span></p>
+<h3 class="serif" style="margin: 0 0 8px; font-size: 34px; line-height: 1.1; font-weight: 400">{{cur.name}}</h3>
+<p style="margin: 0 0 28px; font-size: 15px; color: #D9C9D3">{{cur.maker}} · {{cur.price}}</p>
+<div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap">
+<button sc-camel-on-click="{{prev}}" aria-label="Previous pick" class="round">←</button>
+<button sc-camel-on-click="{{next}}" aria-label="Next pick" class="round">→</button>
+<a href="#" class="ease" style="display: inline-flex; align-items: center; gap: 12px; height: 52px; padding: 0 26px; margin-left: 8px; background: #E3C98A; color: #260B24; text-decoration: none; font-weight: 600; font-size: 15px">Add to bag <span aria-hidden="true">↗</span></a>
+</div>
+</div>
+<div class="deck {{dealClass}}">
+<img class="deck-light" src="assets/spotlight-light.webp" alt="" aria-hidden="true">
+<sc-for list="{{cards}}" as="c" hint-placeholder-count="4">
+<button class="card" sc-camel-on-click="{{c.go}}" aria-label="{{c.label}}" sc-camel-tab-index="{{c.tab}}" aria-hidden="{{c.hidden}}" style="transform: {{c.tf}}; filter: {{c.filter}}; opacity: {{c.op}}; z-index: {{c.z}}"><span class="notch" style="display: block; width: 100%; height: 100%"><img src="{{c.img}}" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: {{c.pos}}; transform: {{c.tf2}}; transform-origin: {{c.to}}"></span></button>
+</sc-for>
+</div>
+</div>
+</div>
+<p style="margin: 48px 0 0; font-size: 13px; color: #D9C9D3">Picks use only the words you choose and what you browse here. Commission never decides what you see. <a href="#" style="color: #E3C98A; text-underline-offset: 4px">How picks are ranked</a></p>
+</div>
+</section>
+
+<footer style="background: #260B24; color: #F6EFE3; border-top: 1px solid rgba(246,239,227,0.16)">
+<div class="wrap" style="padding-top: 32px; padding-bottom: 32px; display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; justify-content: space-between">
+<span style="font-size: 17px; font-weight: 500; letter-spacing: 0.3em">MAPMODE</span>
+<nav aria-label="Footer" style="display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px"><a href="#" style="color: #F6EFE3">Shipping &amp; returns</a><a href="#" style="color: #F6EFE3">Contact</a><a href="#" style="color: #F6EFE3">Privacy</a><a href="#" style="color: #F6EFE3">Terms</a></nav>
+<span style="font-size: 13px; color: #D9C9D3">© 2026 Mapmode</span>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4180}}'>
+const G='assets/adire-look.jpg', IA='assets/indigo-adire-gown.jpg', BA='assets/aso-oke-column-dress.jpg', IK='assets/ivory-kaftan-coat.jpg', DA='assets/draped-hand-woven-gown.jpg', GW='assets/gold-silk-wrap-gown.jpg', C='assets/evening-guests.jpg', CL='assets/beaded-clutch.jpg', PL='assets/plum-linen-two-piece.jpg', AT='assets/designer-at-work.jpg';
+const NOTF={tf:'none', to:'50% 50%'};
+const POOL=[
+ {name:'Indigo adire silk gown', maker:'Ìrìn Studio, Lagos', price:'£540', img:IA, pos:'50% 35%', edit:'The Evening Edit'},
+ {name:'Aso-oke column dress', maker:'Nana Ama Atelier, Accra', price:'£420', img:BA, pos:'50% 35%', edit:'The Evening Edit'},
+ {name:'Ivory embroidered kaftan coat', maker:'Selo, Dakar', price:'£380', img:IK, pos:'50% 35%', edit:'Quiet Tailoring'},
+ {name:'Glass-bead evening clutch', maker:'Wanjiru House, Nairobi', price:'£190', img:CL, pos:'50% 50%', edit:'Heirloom Craft'},
+ {name:'Plum linen two-piece', maker:'Selo, Dakar', price:'£460', img:PL, pos:'50% 40%', edit:'Quiet Tailoring'},
+ {name:'Draped hand-woven gown', maker:'Nana Ama Atelier, Accra', price:'£680', img:DA, pos:'50% 40%', edit:'Heirloom Craft'},
+ {name:'Gold silk wrap gown', maker:'Ìrìn Studio, Lagos', price:'£620', img:GW, pos:'50% 40%', edit:'Bold Print'}
+].map(p => ({...NOTF, ...p}));
+const LOOKS=[
+ {word:'ADIRE', fs:'min(24vw, 330px)', h:'640px', img:'assets/look-adire.webp', alt:'Indigo adire silk one-shoulder gown on a dress form', name:'Indigo adire silk gown', maker:'Ìrìn Studio, Lagos', price:'£540', tag:'On the cover', note:'Hand-dyed with indigo. The resist patterns are drawn by hand before the cloth meets the dye.'},
+ {word:'ASO-OKE', fs:'min(17vw, 250px)', h:'660px', img:'assets/look-aso-oke.webp', alt:'Burgundy and gold aso-oke column gown with a folded fan collar', name:'Aso-oke column gown', maker:'Àdùnní Atelier, Ibadan', price:'£420', tag:'Look two', note:'Hand-woven on narrow looms, strip by strip, then sewn into one column.'},
+ {word:'KAFTAN', fs:'min(19vw, 280px)', h:'600px', img:'assets/look-kaftan.webp', alt:'Ivory hand-embroidered kaftan coat on a dress form', name:'Ivory embroidered kaftan coat', maker:'Selo, Dakar', price:'£380', tag:'Look three', note:'Tonal embroidery stitched by hand around the neckline and cuffs.'},
+ {word:'SILK', fs:'min(30vw, 400px)', h:'640px', img:'assets/look-gold-silk.webp', alt:'Gold and plum silk wrap gown on a dress form', name:'Gold silk wrap gown', maker:'Ìrìn Studio, Lagos', price:'£620', tag:'Look four', note:'Shot silk that turns from gold to plum as it moves.'},
+ {word:'WOVEN', fs:'min(22vw, 320px)', h:'620px', img:'assets/look-woven.webp', alt:'Draped plum and gold hand-woven gown on a dress form', name:'Draped hand-woven gown', maker:'Nana Ama Atelier, Accra', price:'£680', tag:'Look five', note:'Hand-loomed cloth, draped and pinned directly on the form.'}
+];
+const VIBES=[
+ {w:'something bold', order:[0,1,6,3], note:'Bold, as asked'},
+ {w:'something quietly polished', order:[2,4,6,0], note:'Polished, as asked'},
+ {w:'something handmade', order:[5,1,3,2], note:'Made by hand'},
+ {w:'something new to me', order:[6,5,2,4], note:'New to you'}
+];
+const MOMENTS=['every day','the work week','a night out','a celebration','a gift'];
+const EDITS=[
+ {title:'The Evening Edit', curator:'Amara Okafor', role:'stylist', first:'Amara', city:'London', count:12, tags:['After dark', 'Hand-woven', 'Made to move'], thumb:C, hero:C, heroPos:'50% 50%', heroAlt:'Two guests at an evening party in aso-oke and an ivory kaftan suit', items:[0,1,6,3], spots:[{i:1,x:'27%',y:'60%'},{i:2,x:'70%',y:'48%'},{i:3,x:'37%',y:'64%'}], quote:'Pieces that hold the room after dark, and are made to be danced in.', t1:G, t1pos:'50% 30%', t2:CL, t2pos:'50% 50%'},
+ {title:'Heirloom Craft', curator:'Kofi Mensah', role:'textile collector', first:'Kofi', city:'Paris', count:9, tags:['Hand-loomed', 'Beadwork', 'Keep forever'], thumb:'assets/draped-hand-woven-gown.jpg', hero:AT, heroPos:'45% 50%', heroAlt:'A designer at her cutting table in her atelier', items:[5,1,3,2], spots:[], quote:'Work you can feel the hands in.', t1:CL, t1pos:'50% 50%', t2:PL, t2pos:'50% 40%'},
+ {title:'Quiet Tailoring', curator:'Zara Ndlovu', role:'creative director', first:'Zara', city:'New York', count:10, tags:['Clean lines', 'Serious cloth', 'Tonal'], thumb:'assets/ivory-kaftan-coat.jpg', hero:IK, heroPos:'50% 35%', heroAlt:'An ivory embroidered kaftan coat on a gallery mannequin', items:[2,4,6,0], spots:[{i:4,x:'50%',y:'42%'}], quote:'Clean lines, serious cloth, nothing shouting.', t1:PL, t1pos:'50% 40%', t2:C, t2pos:'72% 50%'},
+ {title:'Bold Print', curator:'Tolu Bakare', role:'fashion editor', first:'Tolu', city:'Amsterdam', count:8, tags:['Shot silk', 'Colour', 'Confidence'], thumb:'assets/gold-silk-wrap-gown.jpg', hero:GW, heroPos:'50% 40%', heroAlt:'A gold and plum silk wrap gown', items:[6,5,0,3], spots:[{i:0,x:'55%',y:'55%'}], quote:'Print worn with total confidence.', t1:G, t1pos:'50% 30%', t2:C, t2pos:'28% 50%'}
+];
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state={slide:0, hflip:false, hp:false, open:0, v:0, m:0, flip:false, paused:false, menu:null, hot:-1, pi:0, sflip:false}; }
+  componentDidMount(){ const reduce = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; if (reduce) { this.setState({hp: true}); } this.timer = setInterval(() => { if (!this.state.hp) this.goSlide((this.state.slide + 1) % LOOKS.length); }, 6000); }
+  componentWillUnmount(){ clearInterval(this.timer); }
+  goSlide(k){ this.setState({slide: k, hflip: !this.state.hflip}); }
+  bump(next){ this.setState({...next, pi: 0, flip: !this.state.flip}); }
+  renderVals() {
+    const {open, v, m, flip, paused, menu, hot, pi, sflip} = this.state;
+    const vibe = VIBES[v];
+    const picks = vibe.order.map((i, k) => ({...POOL[i], reason: k === 0 ? vibe.note + ', for ' + MOMENTS[m] : 'From ' + POOL[i].edit}));
+    const edits = EDITS.map((e, i) => ({...e, open: i === open, sel: i === open ? 'true' : 'false', rows: i === open ? '1fr' : '0fr', titleColor: i === open ? '#260B24' : '#8A7484', initials: e.curator.split(' ').map(w => w[0]).join(''), m0: POOL[e.items[0]].img, m0pos: POOL[e.items[0]].pos, m1: POOL[e.items[1]].img, m1pos: POOL[e.items[1]].pos, m2: POOL[e.items[2]].img, m2pos: POOL[e.items[2]].pos, bar: i === open ? '#260B24' : 'transparent', select: () => { if (i !== this.state.open) this.setState({open: i, sflip: !this.state.sflip}); }, turn: i === open ? '45deg' : '0deg', thumbOpacity: i === open ? 0 : 1,
+      items: e.items.map((k, n) => ({...POOL[k], n: n + 1, enter: () => this.setState({hot: n + 1}), leave: () => this.setState({hot: -1})})), revealCls: i === open ? 'open-reveal' : '', itemsCls: i === open ? 'items-in' : '', spots: e.spots.map(sp => { const n = e.items.indexOf(sp.i) + 1; return {n, x: sp.x, y: sp.y, label: n + ': ' + POOL[sp.i].name, cls: i === open ? (hot === n ? 'spot pulse' : 'spot pop') : 'spot'}; }), toggle: () => this.setState({open: i === open ? -1 : i})}));
+    const N = picks.length;
+    const cards = picks.map((p, k) => { let off = k - pi; if (off > N / 2) off -= N; if (off < -N / 2 + 0.5) off += N; const a = Math.abs(off);
+      return {img: p.img, pos: p.pos, tf2: p.tf, to: p.to, label: 'Show ' + p.name, z: 10 - a,
+        tf: 'translateX(' + (off * 62) + '%) rotateY(' + (-off * 34) + 'deg) scale(' + (1 - a * 0.16) + ')',
+        filter: 'blur(' + (a * 2.5) + 'px) brightness(' + (1 - a * 0.28) + ')', op: a > 1.5 ? 0 : 1, tab: a > 1.5 ? -1 : 0, hidden: a > 1.5, go: () => this.setState({pi: k})}; });
+    const ed0 = EDITS[Math.max(0, open)];
+    const hotN = hot > 0 ? hot : 1;
+    const cur = Math.max(0, open), NE = EDITS.length;
+    const go = k => this.setState({open: (k + NE) % NE, hot: -1, sflip: !this.state.sflip});
+    const its = ed0.items.map((k, n) => ({...POOL[k], n: n + 1}));
+    const hov = n => ({enter: () => this.setState({hot: n}), leave: () => this.setState({hot: -1})});
+    const rows = its.map(p => ({n: String(p.n).padStart(2, '0'), name: p.name, maker: p.maker, price: p.price, cls: hotN === p.n ? 'hot' : '', ...hov(p.n)}));
+    const ed = {...ed0, num: String(cur + 1).padStart(2, '0'), ghost: ed0.title.replace(/^The /, '').split(' ')[0], p1: its[0], p2: its[3], rows};
+    const edDots = EDITS.map((e, k) => ({cls: k === cur ? 'eds-dot on' : 'eds-dot', cur: k === cur ? 'true' : 'false', label: 'Show ' + e.title + ' by ' + e.first, go: () => go(k)}));
+    const nextTitle = EDITS[(cur + 1) % NE].title;
+    const prevEdit = () => go(cur - 1), nextEdit = () => go(cur + 1);
+    const {slide, hflip, hp} = this.state;
+    const look = {...LOOKS[slide], num: String(slide + 1).padStart(2, '0')};
+    const nextLooks = [1, 2].map((d, j) => { const k = (slide + d) % LOOKS.length; return {name: LOOKS[k].name, img: LOOKS[k].img, rot: j === 0 ? 'rotate(-6deg)' : 'rotate(5deg)', go: () => this.goSlide(k)}; });
+    const dots = LOOKS.map((l, k) => ({cls: k === slide ? 'dot on' : 'dot', cur: k === slide ? 'true' : 'false', label: 'Show look ' + (k + 1) + ': ' + l.name, go: () => this.goSlide(k)}));
+    return {
+      edDots, nextTitle, prevEdit, nextEdit,
+      look, nextLooks, dots, wordClass: hflip ? 'wA' : 'wB', garmentClass: hflip ? 'gA' : 'gB', cardClass: hflip ? 'cA' : 'cB', progClass: (hflip ? 'pA' : 'pB'),
+      hpClass: hp ? 'hero-paused' : '', heroPause: () => this.setState({hp: true}), heroPlay: () => this.setState({hp: false}),
+      heroToggle: () => this.setState({hp: !hp}), heroLabel: hp ? 'Play the looks' : 'Pause the looks', heroIcon: hp ? '▶' : '❚❚',
+      ed, stageClass: sflip ? 'st-a' : 'st-b',
+      cards, cur: picks[pi], curNum: String(pi + 1).padStart(2, '0'), total: String(N).padStart(2, '0'),
+      next: () => this.setState({pi: (pi + 1) % N}), prev: () => this.setState({pi: (pi - 1 + N) % N}),
+      edits, picks, vibe: vibe.w, tickerClass: paused ? 'paused' : '', tickerIcon: paused ? '▶' : '❚❚', tickerLabel: paused ? 'Play moving text' : 'Pause moving text', toggleTicker: () => this.setState({paused: !paused}), moment: MOMENTS[m],
+      swapClass: flip ? 'swap-a' : 'swap-b', dealClass: flip ? 'deal-a' : 'deal-b',
+      openVibe: () => this.setState({menu: menu === 'v' ? null : 'v'}),
+      openMoment: () => this.setState({menu: menu === 'm' ? null : 'm'}),
+      vibeOpen: menu === 'v', momentOpen: menu === 'm', menuOpen: !!menu,
+      menuLabel: menu === 'v' ? 'Choose a style' : 'Choose a moment',
+      menuItems: (menu === 'v' ? VIBES.map(x => x.w) : MOMENTS).map((label, idx) => { const on = menu === 'v' ? idx === v : idx === m; return {label, on, bg: on ? '#E3C98A' : 'transparent', fg: on ? '#260B24' : '#F6EFE3', border: on ? '#E3C98A' : 'rgba(246,239,227,0.35)', pick: () => this.bump(menu === 'v' ? {v: idx, menu: null} : {m: idx, menu: null})}; }),
+      shuffle: () => this.bump({menu: null, v: (v + 1 + Math.floor(Math.random() * (VIBES.length - 1))) % VIBES.length, m: Math.floor(Math.random() * MOMENTS.length)})
+    };
+  }
+}
+</script>
+</body>
+</html>
